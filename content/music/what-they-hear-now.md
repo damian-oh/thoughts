@@ -25,7 +25,13 @@ Miles dismisses the idea. Earlier in the same conversation, he says that he cann
 
 "They have to take what they hear now," he says. "The lazy ones play like we used to play."
 
-He had made music that generations of musicians would study. I was one of them. Yet he seemed more interested in what younger musicians were hearing now than in whether they knew what he had played.
+When I was studying at Howon University, a professor often told us, "You need to know where the music you are playing came from."
+
+I doubted that. I did not like the Beatles, but that was not the whole reason. I wondered whether knowing the roots of the music was necessary to become a good musician.
+
+To be honest, I am still not sure.
+
+Miles had made music that generations of musicians would study. I was one of them. Yet he seemed more interested in what younger musicians were hearing now than in whether they knew what he had played.
 
 What I admire is how he seemed to know what mattered to him and was able to focus on it. Whenever I think about his words, I find myself asking questions that go beyond music.
 
