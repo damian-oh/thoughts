@@ -39,3 +39,9 @@ I could understand what my friend meant by asking for an ES-335. I could draw on
 But none of that required me to hear the finished part before I played it. When I first played along with the track, I did not know what those four bars would sound like.
 
 I knew what I could try. When I heard something I liked, I played it again.
+
+---
+
+You can watch me play the guitar solo below.
+
+[The Sound I Had in Mind - Watch on YouTube](https://youtube.com/shorts/zSanUORAd_A?si=9MPOsXrLGoMm1Iss)

@@ -73,3 +73,9 @@ The program still distinguishes the two states. The `ObservingState` accumulates
 I can still recognize the experiences I was trying to describe.
 
 But I no longer draw the line between those two states in the same place.
+
+---
+
+Below is a short demonstration of the program.
+
+[Consciousness Oscillation - Watch on YouTube](https://youtube.com/shorts/yu-G5OhdW2I?si=1NpIh9l5N_KoH7YL)
