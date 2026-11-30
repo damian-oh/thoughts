@@ -19,3 +19,4 @@ I studied music, wanted to leave it, and eventually started playing again. These
 11. [[What Came Naturally]]: Reconsidering my own judgment about musical talent.
 12. [[Something to Build]]: Recreating an old arrangement and accepting the limitations of what I made.
 13. [[A Shorter Solo]]: On shortening guitar solos to better serve the song.
+14. [[What They Hear Now]]: What I learned from Miles Davis about music and paying attention to what matters.

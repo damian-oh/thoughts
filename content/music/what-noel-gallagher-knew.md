@@ -39,8 +39,6 @@ Instead, when I listen to early Oasis, I hear an almost unreasonable movement in
 
 *We'll find a way of chasing the sun.*
 
-— Oasis, "Rock 'n' Roll Star," "Live Forever," and "Slide Away"; written by Noel Gallagher.
-
 There is something almost ridiculous about it. Perhaps that is part of why it works.
 
 When I was thirteen, none of this struck me as technically remarkable. I did not have enough knowledge for that. I heard songs I loved, learned the chords, tried to play them, and wanted to do the same thing.
