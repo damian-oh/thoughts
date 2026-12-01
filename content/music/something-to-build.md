@@ -8,7 +8,7 @@ aliases:
   - /something-to-build
 ---
 
-In 2019, during my first year at Howon University, I worked with my ensemble members on an arrangement of *She's Leaving Home* by The Beatles. We eventually performed it, and it became the most satisfying performance of my life.
+In 2019, during my first year at Howon University, I worked with my ensemble members on an arrangement of [*She's Leaving Home*](https://youtu.be/VaBPY78D88g?si=BlYiAVd3GLDUU3lQ) by The Beatles. We eventually performed it, and it became the most satisfying performance of my life.
 
 Recently, while preparing for a show, I decided to revisit that arrangement. This time, I needed to recreate the parts that my ensemble members had played. I began rebuilding the arrangement in [Bitwig Studio](https://www.bitwig.com/), recording or sequencing the instruments one by one.
 

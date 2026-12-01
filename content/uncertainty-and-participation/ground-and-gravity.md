@@ -12,7 +12,7 @@ I often tell people that the only things I truly know are secondary dominants an
 
 It is a joke, but not entirely. There is a specific comfort in those two domains. A secondary dominant operates within a defined harmonic structure: given a key and a target chord, its function is precise and verifiable. Reversing a list in Python offers the same sort of clarity. `reverse()` rearranges the elements in place and returns nothing. `[::-1]` leaves the original untouched and produces a new list. The difference is small, and it is entirely knowable.
 
-During my time at Howon University, a professor asked a student if he knew Al Jarreau's *Breakin' Away*. The student replied that he did. The professor then asked, "Have you memorized the chords?" When the student admitted he hadn't, the professor said, "Then you don't know it."
+During my time at Howon University, a professor asked a student if he knew Al Jarreau's [*Breakin' Away*](https://youtu.be/aZ67bpvH3_U?si=xAg0gqmhJ-Tza-kA). The student replied that he did. The professor then asked, "Have you memorized the chords?" When the student admitted he hadn't, the professor said, "Then you don't know it."
 
 At the time, the remark felt somewhat strict, but it pointed toward a specific definition of knowledge: partial familiarity is not knowledge. If you cannot reconstruct the structure precisely, you remain outside it. The demand was also proportional. She was speaking to students who had chosen the field and were capable of reconstructing it. The standard was strict because we were in a position to meet it.
 

@@ -57,7 +57,7 @@ I approached the album with anticipation and some nervousness. I had been listen
 
 I listened, and I thought it was excellent.
 
-The songwriting and production impressed me, but what stayed with me most was *Only One*.
+The songwriting and production impressed me, but what stayed with me most was [*Only One*](https://youtu.be/gbY35xeYS7Y?si=QHNeaVMVcjIxo9qh).
 
 There is a passage in which Kim Jong-wan speaks of memories and dreams.
 

@@ -7,7 +7,7 @@ aliases:
   - /what-is-not-made-explicit
 ---
 
-About a year ago, while talking with an AI, I encountered the word *aphantasia* for the first time.
+About a year ago, while talking with an AI, I encountered the word [*aphantasia*](https://en.wikipedia.org/wiki/Aphantasia) for the first time.
 
 Until then, I had apparently assumed that expressions such as "imagine this" or "picture this in your mind" simply meant "think about this." It had not occurred to me that, for many people, these expressions referred to something more literal.
 
