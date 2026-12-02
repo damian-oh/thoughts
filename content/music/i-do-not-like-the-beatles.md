@@ -31,8 +31,6 @@ Yet I love hearing him play nylon-string guitar, and I enjoy the way he plays me
 
 Recognizing how important a musician is does not mean I will like their music. But I am also not sure what it means to like or dislike a musician whose work I enjoy to such varying degrees.
 
-Perhaps saying that I hate the Beatles is not an accurate description of how I feel about their music.
-
-I am not sure saying that I like them would be any more accurate.
+Perhaps saying that I hate the Beatles is not an accurate description of how I feel about their music. I am not sure saying that I like them would be any more accurate.
 
 Still, I have just listed six of their songs that I love.
