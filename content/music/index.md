@@ -20,3 +20,4 @@ I studied music, wanted to leave it, and eventually started playing again. These
 12. [[Something to Build]]: Recreating an old arrangement and accepting the limitations of what I made.
 13. [[A Shorter Solo]]: On shortening guitar solos to better serve the song.
 14. [[What They Hear Now]]: What I learned from Miles Davis about music and paying attention to what matters.
+15. [[Music, Not Just Atmosphere]]: On the difference between creating an atmosphere and writing music, and the kind of musician I respect.
