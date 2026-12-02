@@ -21,7 +21,7 @@ I said, "That is what I meant!"
 
 It is not that I deny their place in the history of music. I simply do not connect with their music emotionally. When I listen to [the opening track](https://youtu.be/QlgNMZnLsIQ?si=Fh97HGntWXsZOE4E) of *Sgt. Pepper's Lonely Hearts Club Band*, an album people always praise, the guitar sound bothers me.
 
-At the same time, saying that I dislike the Beatles is not entirely accurate. I genuinely love [[Something to Build|*She's Leaving Home*]], *Lucy in the Sky with Diamonds*, *Octopus's Garden*, *While My Guitar Gently Weeps*, *A Day in the Life*, and *Come Together*.
+At the same time, saying that I dislike the Beatles is not entirely accurate. I genuinely love *[[Something to Build|She's Leaving Home]]*, *Lucy in the Sky with Diamonds*, *Octopus's Garden*, *While My Guitar Gently Weeps*, *A Day in the Life*, and *Come Together*.
 
 I feel a similar way about [Pat Metheny](https://en.wikipedia.org/wiki/Pat_Metheny).
 
