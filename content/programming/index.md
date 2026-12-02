@@ -12,3 +12,4 @@ Programming gives me ways to observe how deterministic systems work and what can
 4. [[What the Schema Leaves Out]]: Modelling music in a database and storing an interpretation.
 5. [[Between Two States]]: Revisiting a Python model of my consciousness and how my experience has changed since I made it.
 6. [[I Like Building Things]]: On enjoying building software more than writing code itself.
+7. [[No Space Left to Delete]]: An unexpected difficulty in freeing up disk space on a Raspberry Pi.
