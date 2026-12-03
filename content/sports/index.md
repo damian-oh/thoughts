@@ -13,3 +13,4 @@ Memories of playing sports and supporting teams. Some concern the games themselv
 5. [[A Protoss Player]]: Learning StarCraft from my father and growing up as a Protoss player.
 6. [[Under the Bar]]: The concentration and satisfaction I found in lifting heavy weights.
 7. [[Three Managers]]: What I admire about Pep Guardiola, José Mourinho, and Thomas Tuchel.
+8. [[Rodri]]: On watching Rodri dominate matches, from Manchester City to the 2026 World Cup.
