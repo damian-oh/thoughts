@@ -13,3 +13,4 @@ Programming gives me ways to observe how deterministic systems work and what can
 5. [[Between Two States]]: Revisiting a Python model of my consciousness and how my experience has changed since I made it.
 6. [[I Like Building Things]]: On enjoying building software more than writing code itself.
 7. [[No Space Left to Delete]]: An unexpected difficulty in freeing up disk space on a Raspberry Pi.
+8. [[A Typo in the Endpoint]]: A small reminder of why I do not miss writing code by hand.
