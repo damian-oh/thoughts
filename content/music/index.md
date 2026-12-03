@@ -22,3 +22,4 @@ I studied music, wanted to leave it, and eventually started playing again. These
 14. [[What They Hear Now]]: What I learned from Miles Davis about music and paying attention to what matters.
 15. [[music-not-just-atmosphere|Music, Not Just Atmosphere]]: On the difference between creating an atmosphere and writing music, and the kind of musician I respect.
 16. [[I Do Not Like the Beatles]]: On musical taste and what it means to like or dislike a musician.
+17. [[Played with the Feet]]: On my preferences in guitar gear and what I consider part of the instrument.
