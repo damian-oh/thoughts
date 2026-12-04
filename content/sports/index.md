@@ -19,3 +19,4 @@ Memories of playing sports and supporting teams. Some concern the games themselv
 - [[The Night at Pet Sounds]]: Supporting Manchester City across a decade of dominance, overthinking, and controversy.
 - [[Three Managers]]: What I admire about Pep Guardiola, José Mourinho, and Thomas Tuchel.
 - [[Rodri]]: On watching Rodri dominate matches, from Manchester City to the 2026 World Cup.
+- [[Why Baseball]]: On the time baseball gives me to think and why a game is never over until the final out.
