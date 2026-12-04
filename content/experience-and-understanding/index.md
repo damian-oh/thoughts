@@ -19,3 +19,4 @@ These notes concern experiences I have had trouble describing or understanding.
 11. [[Without Drawing a Line]]: Collaborating with people and AI without imposing a strict distinction between the two.
 12. [[If I Cannot Tell]]: Questioning the importance of differences that do not survive a blind test.
 13. [[Between Korean and English]]: Observing how my writing changes when moving between Korean and English.
+14. [[Seventeen Months]]: Losing weight and reflecting on what else changed along the way.
