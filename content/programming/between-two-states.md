@@ -10,7 +10,7 @@ aliases:
 
 A little over a year ago, I tried to describe how I experienced consciousness. At the time, I thought of myself as moving between two states.
 
-In one, I observed and examined the world around me. I questioned what I perceived, what I could know, and whether I could be certain of any of it. I could think clearly, but the process was often exhausting. Sometimes, the questions themselves became a source of distress.
+In one, I observed and examined the world around me. I questioned what I perceived, what I could know, and whether I could be certain of any of it. I could think clearly, but the process was often exhausting. Sometimes, the questions themselves became a [[Rigour as Paralysis|source of distress]].
 
 I called this the `ObservingState`.
 

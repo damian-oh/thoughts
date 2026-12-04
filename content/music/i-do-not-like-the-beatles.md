@@ -11,7 +11,7 @@ Whenever I say that I do not like the Beatles, it almost always starts an argume
 
 People respond in different ways.
 
-"But you like Oasis. Their whole thing is based on the Beatles!"
+"But you like [[What Noel Gallagher Knew|Oasis]]. Their whole thing is based on the Beatles!"
 
 "I know. I think I am screwed."
 

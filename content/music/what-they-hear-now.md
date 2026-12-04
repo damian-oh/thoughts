@@ -27,7 +27,7 @@ Miles dismisses the idea. Earlier in the same conversation, he says that he cann
 
 When I was studying at Howon University, a professor often told us, "You need to know where the music you are playing came from."
 
-I doubted that. I did not like the Beatles, but that was not the whole reason. I wondered whether knowing the roots of the music was necessary to become a good musician.
+I doubted that. [[I Do Not Like the Beatles|I did not like the Beatles]], but that was not the whole reason. I wondered whether knowing the roots of the music was necessary to become a good musician.
 
 To be honest, I am still not sure.
 

@@ -30,7 +30,7 @@ But I still enjoyed the idea of playing that way.
 
 Over the following years, City changed considerably.
 
-Pep Guardiola arrived in 2016. Touré gradually lost his place in the team, but I enjoyed watching City develop into one of the strongest clubs in football. I liked Guardiola's football, even when his decisions were difficult to understand.
+[[Three Managers|Pep Guardiola]] arrived in 2016. Touré gradually lost his place in the team, but I enjoyed watching City develop into one of the strongest clubs in football. I liked Guardiola's football, even when his decisions were difficult to understand.
 
 The 2021 Champions League final against Chelsea was particularly painful.
 
@@ -48,7 +48,7 @@ City were playing Inter Milan.
 
 Most people in the bar were not City supporters. In fact, it seemed that only the City supporters were cheering for City, while almost everyone else wanted Inter to win.
 
-When Rodri scored in the second half, I heard cheers and groans at the same time.
+When [[Rodri]] scored in the second half, I heard cheers and groans at the same time.
 
 City held on.
 
@@ -62,7 +62,7 @@ Then the bar played [*Don't Look Back In Anger*](https://youtu.be/cmpRLQZkTb8?si
 
 Everyone sang along.
 
-I had loved Oasis since I was young. I did not become a City supporter because of them, although I began loving Oasis and City around the same period of my life. Over time, my affection for the two had become connected.
+I had loved [[What Noel Gallagher Knew|Oasis]] since I was young. I did not become a City supporter because of them, although I began loving Oasis and City around the same period of my life. Over time, my affection for the two had become connected.
 
 That morning, hearing the song in a bar full of people who had just watched the same match, I thought about how long I had been waiting.
 

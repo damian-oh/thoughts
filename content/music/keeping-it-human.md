@@ -71,4 +71,4 @@ A song does not owe us a biography. It does not become better because someone su
 
 Perhaps music only needs to be worth listening to.
 
-If we cannot tell the difference without first asking who made it, I am not sure the problem is with the music.
+If we [[If I Cannot Tell|cannot tell the difference]] without first asking who made it, I am not sure the problem is with the music.

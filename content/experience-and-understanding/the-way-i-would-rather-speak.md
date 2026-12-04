@@ -52,7 +52,7 @@ I can disagree with someone without feeling obliged to take their argument apart
 
 I can be more affirming when someone's thoughts resonate with my own.
 
-Perhaps what has changed is not my interest in objectivity, but my interest in participation.
+Perhaps what has changed is not my interest in objectivity, but my interest in [[Firmness Without Finality|participation]].
 
 I seem to have become more interested in interacting with the people and things I encounter in this life, rather than primarily examining them from a distance. I do not think these two attitudes are mutually exclusive. Participating in something does not necessarily prevent me from evaluating it, just as keeping my distance does not guarantee that my evaluation will be accurate.
 

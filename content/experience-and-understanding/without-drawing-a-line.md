@@ -32,4 +32,4 @@ I feel the same way. I see no reason not to work with AI.
 
 I try not to draw a strict line between working with people and working with AI. If a situation requires a person, or if I want to work with one, I can work with a person. If a task calls for AI, or if I want to collaborate with AI, I can do that instead.
 
-As long as no one is harmed and the result is good, the method itself matters less to me.
+As long as no one is harmed and the result is good, [[The Result I Wanted|the method itself matters less to me]].

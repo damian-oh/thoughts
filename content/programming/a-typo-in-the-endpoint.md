@@ -46,4 +46,4 @@ I stopped coding by hand right away.
 
 There are many fascinating things people say about AI writing code, but what I appreciated at the time was something smaller: I no longer have to waste time hunting down a missing semicolon, a misplaced comma, or a simple typo in a route.
 
-I still want to understand what I am building and how the pieces fit together. I just do not miss spending fifteen minutes staring at a screen because I misspelled a single word.
+I still want to understand [[I Like Building Things|what I am building]] and how the pieces fit together. I just do not miss spending fifteen minutes staring at a screen because I misspelled a single word.
