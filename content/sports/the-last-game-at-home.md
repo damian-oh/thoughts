@@ -26,9 +26,9 @@ One occurred in August 2016, involving the relief pitcher Chung Jae-hoon. He had
 
 In 2016, back in a Doosan uniform, he was once again carrying the bullpen. Every fan I knew shared the same hope that he would be the one to throw the final pitch and seal the championship.
 
-Then, late in the season, a hard-hit ball struck his right forearm on the mound. Even with his pitching arm fractured, he picked up the ball with his left hand and tried to throw to first base to record the out. It was his last appearance of the year. The Bears went on to sweep the Korean Series in four games, winning the championship without him on the field.
+Then, late in the season, a hard-hit ball [struck his right forearm](https://youtu.be/pzsyOevkIyk?si=JzuY1GUAQj-UsI6M&t=51) on the mound. Even with his pitching arm fractured, he picked up the ball with his left hand and tried to throw to first base to record the out. It was his last appearance of the year. The Bears went on to sweep the Korean Series in four games, winning the championship without him on the field.
 
-Another moment came in late August 2019. At the time, the Bears were in second place, chasing first-place SK by a wide gap. On August 28, in a game against SK, Oh Jae-won was on third base when he suddenly stole home plate. I remember that play as one of the defining moments of the team's remarkable late-season run. The Bears went on to close the gap and eventually claimed first place on the final day of the regular season.
+Another moment came in late August 2019. At the time, the Bears were in second place, chasing first-place SK by a wide gap. On August 28, in a game against SK, Oh Jae-won was on third base when he suddenly [stole home plate](https://youtu.be/0egKOXHb65w?si=PbtzoCuU-qJXQppJ&t=47). I remember that play as one of the defining moments of the team's remarkable late-season run. The Bears went on to close the gap and eventually claimed first place on the final day of the regular season.
 
 Those two plays still represent what the team felt like to me back then. A veteran trying to throw the ball with his non-pitching hand after breaking his arm, and a runner breaking for home when no one expected him to try.
 

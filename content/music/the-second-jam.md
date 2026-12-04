@@ -16,7 +16,7 @@ It did not go well. I struggled to follow the music and could barely find anythi
 
 When the jam ended, I went outside and wandered around by myself for quite some time. It was a familiar experience.
 
-On the first day of my first semester at Howon University, I heard a fellow guitarist play *Stella by Starlight*. I knew the tune well. I had practised it extensively and had even performed a prepared solo over it during my entrance exam. But what I heard that day was different.
+On the first day of my first semester at Howon University, I heard a fellow guitarist play [*Stella by Starlight*](https://youtu.be/XGx1HvLV_NQ?si=3l6FazJdFoHVvRc3). I knew the tune well. I had practised it extensively and had even performed a prepared solo over it during my entrance exam. But what I heard that day was different.
 
 My classmate was improvising. I could recognize the harmonic ideas and understand the lines he played. There was nothing in his playing that I could not explain theoretically.
 
@@ -32,7 +32,7 @@ There was, however, another experience from that first year.
 
 During the summer break, two instructors at Howon University held a workshop. I had not planned to participate, but a pianist friend asked me to take her place because something had come up.
 
-The piece was Michael Jackson's *Rock with You*. My task was to play the vocal melody on guitar. After hearing my first attempt, one of the instructors told me to try again.
+The piece was Michael Jackson's [*Rock with You*](https://youtu.be/5X-Mrc2l1d0?si=QX_grTRw81rupapH). My task was to play the vocal melody on guitar. After hearing my first attempt, one of the instructors told me to try again.
 
 "Concentrate as much as you possibly can. Try as hard as you possibly can to play well. Really concentrate, and really try to do your best."
 

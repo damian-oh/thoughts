@@ -9,7 +9,7 @@ aliases:
 
 My favourite Miles Davis recording is his version of Michael Jackson's [*Human Nature*](https://youtu.be/zbAQfBH3R4E?si=0zR_wSVZy_hpc8pO), from the 1985 album *You're Under Arrest*.
 
-As a music student, I learned the Dorian mode by playing *So What*. It is still my favourite mode. Even when I play in G Mixolydian, I tend to think in D Dorian instead.
+As a music student, I learned the Dorian mode by playing [*So What*](https://youtu.be/ylXk1LBvIqU?si=Obc7ekqYNdHVmJEn). It is still my favourite mode. Even when I play in G Mixolydian, I tend to think in D Dorian instead.
 
 But part of what makes *Human Nature* my favourite has little to do with the music itself.
 

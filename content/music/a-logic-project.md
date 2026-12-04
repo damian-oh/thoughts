@@ -8,7 +8,7 @@ aliases:
   - /a-logic-project
 ---
 
-A few days ago, I visited a friend's house and spent some time looking through his Logic projects.
+A few days ago, I visited a friend's house and spent some time looking through his [Logic](https://www.apple.com/ca/logic-pro/) projects.
 
 He leads an amazing band, and I have always thought highly of his mixing. Of all the musicians I have met in person, he is one of the best at it. I had listened to many of his songs before that evening, some of them quite extensively, but I had never seen how they were made.
 
@@ -16,7 +16,7 @@ There were a few things I did not expect.
 
 In one song, he had used a pitch shifter to change the key of a recorded vocal. In another, he had used MP3 files as samples. He liked to compress his vocals heavily, which made the breaths more prominent. To control them, he automated the level of the signal going into the compressor, reducing the breaths while keeping the heavy compression on the vocal.
 
-He also told me that he did not own Melodyne, widely used software for editing vocal pitch and timing.
+He also told me that he did not own [Melodyne](https://www.celemony.com/en/melodyne/what-is-melodyne), widely used software for editing vocal pitch and timing.
 
 At one point, he showed me a vocal track that he had processed with Logic's Flex Pitch. The part was in a low register, and he had found it difficult to sing without vibrato. So he had simply flattened the vibrato.
 

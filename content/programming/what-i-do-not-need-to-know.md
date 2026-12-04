@@ -12,7 +12,7 @@ I have written backend applications in both C# with .NET and Python with FastAPI
 
 This is not because I believe Python is inherently superior. Both languages and their ecosystems offer powerful tools, and there are problems for which I might prefer one over the other. But I have always appreciated how Python allows me to concentrate on the problem I am trying to solve.
 
-There is a small Easter egg in Python. If you run `import this`, the interpreter prints *The Zen of Python*, a collection of principles about how Python should be written.
+There is a small Easter egg in Python. If you run `import this`, the interpreter prints [*The Zen of Python*](https://peps.python.org/pep-0020/), a collection of principles about how Python should be written.
 
 Some of them have stayed with me.
 

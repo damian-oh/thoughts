@@ -58,7 +58,7 @@ After years of watching the team fall short in Europe, City had finally won the 
 
 Everyone at Pet Sounds congratulated us.
 
-Then the bar played *Don't Look Back In Anger* by Oasis.
+Then the bar played [*Don't Look Back In Anger*](https://youtu.be/cmpRLQZkTb8?si=djhFLCivfUC6VPB9) by Oasis.
 
 Everyone sang along.
 

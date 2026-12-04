@@ -13,7 +13,7 @@ I have already written about [[What Noel Gallagher Knew|Noel Gallagher]], and ho
 
 My reasons for admiring NELL are somewhat different.
 
-For a long time, *Healing Process* was my favourite NELL album. Songs such as *오후와의 대화*, *안녕히 계세요*, *Movie*, and *51분 전* expressed a skeptical attitude toward the world, sometimes approaching despair.
+For a long time, [*Healing Process*](https://open.spotify.com/album/0o1w5ikJwyvEcBb1unoNTI?si=ECLVj6D2Q4CVjxX2L6hXpw) was my favourite NELL album. Songs such as *오후와의 대화*, *안녕히 계세요*, *Movie*, and *51분 전* expressed a skeptical attitude toward the world, sometimes approaching despair.
 
 What I liked was that the songs did not seem interested in resolving those feelings into something positive. The doubt remained doubt. Despair was not necessarily followed by reassurance. There was no obligation to conclude that everything would eventually be all right.
 

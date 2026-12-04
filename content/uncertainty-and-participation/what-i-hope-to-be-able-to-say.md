@@ -8,7 +8,7 @@ aliases:
   - /what-i-hope-to-be-able-to-say
 ---
 
-I first read Bertrand Russell's *What I Have Lived For* when I was eighteen.
+I first read Bertrand Russell's [*What I Have Lived For*](https://www.sindark.com/LaTeX/livedfor.pdf) when I was eighteen.
 
 Around the same time, I read his autobiography in full. I already admired him then, but the final sentence of that short piece did not strike me as strongly as it does now.
 
