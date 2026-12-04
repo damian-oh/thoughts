@@ -40,7 +40,7 @@ This does not mean that my choices make no difference. I can decide to approach 
 
 But things do not always turn out as I expect.
 
-Even if I could know in advance that a particular encounter would change my life, I am not sure I could know what that change would look like, whether it would happen as anticipated, or how I would eventually understand it. Knowing something about a possible outcome might influence my choices, but those choices would not give me [[Control and the Uncontrollable|complete control]] over what followed.
+Even if I could know in advance that a particular encounter would change my life, I am not sure I could know what that change would look like, whether it would happen as anticipated, or how I would eventually understand it. Knowing something about a possible outcome might influence my choices, but those choices would not give me [[Control and the Uncontrollable|complete control over what followed]].
 
 I suppose the same is true of many things beyond encounters.
 
