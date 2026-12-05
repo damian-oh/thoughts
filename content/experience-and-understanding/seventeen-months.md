@@ -31,4 +31,4 @@ I do not know whether those changes had anything to do with losing weight or wit
 
 I do not feel proud of having lost that much weight. Still, if I found myself in the same situation again, I think I would approach it the same way.
 
-I still do not know exactly what a good life is. But I want to live one.
+I still do not know exactly what a good life is. [[What I Hope to Be Able to Say|But I want to live one]].
