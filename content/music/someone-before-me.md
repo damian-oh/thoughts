@@ -9,7 +9,7 @@ aliases:
 
 I had known of [Shin Hae-chul](https://en.wikipedia.org/wiki/Shin_Hae-chul) for a long time, but it was shortly after entering Howon University that I began listening to his music seriously.
 
-I was impressed by his abilities in songwriting, arrangement, and sound production. When I think of musicians in Korean popular music whose skills across all these areas I find exceptional, Shin Hae-chul, [[What Came Naturally|eAeon]], [[Not Yet|Kim Jong-wan]], and [Kim Chun-chu](https://en.wikipedia.org/wiki/Silica_Gel_(band)) come to mind.
+I was impressed by his abilities in songwriting, arrangement, and sound production. When I think of musicians in Korean popular music whose skills across all these areas I find exceptional, Shin Hae-chul, eAeon, [[Not Yet|Kim Jong-wan]], and Kim Chun-chu come to mind.
 
 I like *Mars, The Bringer Of War*, *단 하나의 약속*, *일상으로의 초대*, and *The Ocean (불멸에 관하여)*.
 
