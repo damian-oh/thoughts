@@ -31,3 +31,4 @@ I studied music, wanted to leave it, and eventually started playing again. These
 - [[What They Hear Now]]: What I learned from Miles Davis about music and paying attention to what matters.
 - [[music-not-just-atmosphere|Music, Not Just Atmosphere]]: On the difference between creating an atmosphere and writing music, and the kind of musician I respect.
 - [[I Do Not Like the Beatles]]: On musical taste and what it means to like or dislike a musician.
+- [[Someone Before Me]]: On Shin Hae-chul and the comfort of seeing someone who thought, acted, and made things.
