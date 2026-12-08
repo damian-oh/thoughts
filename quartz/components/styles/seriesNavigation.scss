@@ -1,0 +1,50 @@
+@use "../../styles/variables.scss" as *;
+
+.series-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 1.5rem 0 2rem;
+
+  @media all and ($mobile) {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  & .series-nav-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    max-width: 48%;
+
+    @media all and ($mobile) {
+      max-width: 100%;
+    }
+  }
+
+  & .series-nav-next {
+    margin-left: auto;
+    text-align: right;
+    align-items: flex-end;
+
+    @media all and ($mobile) {
+      align-self: flex-end;
+    }
+  }
+
+  & .series-nav-label {
+    font-size: 0.85rem;
+    font-weight: $normalWeight;
+    color: var(--gray);
+  }
+
+  & .series-nav-title {
+    color: var(--secondary);
+    transition: color 0.2s ease;
+  }
+
+  & a.series-nav-item:hover .series-nav-title {
+    color: var(--tertiary);
+  }
+}
