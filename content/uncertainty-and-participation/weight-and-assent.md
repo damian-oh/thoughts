@@ -1,4 +1,5 @@
 ---
+created: 2026-07-28
 title: Weight and Assent
 tags:
   - uncertainty

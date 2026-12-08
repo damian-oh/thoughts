@@ -1,4 +1,5 @@
 ---
+created: 2026-11-20
 title: Between Two States
 tags:
   - consciousness

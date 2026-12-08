@@ -1,4 +1,5 @@
 ---
+created: 2026-11-03
 title: Behind the Plate
 tags:
   - baseball

@@ -1,4 +1,5 @@
 ---
+created: 2026-11-24
 title: The Question Before the Scale
 tags:
   - harmony

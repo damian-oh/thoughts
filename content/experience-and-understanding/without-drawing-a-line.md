@@ -1,4 +1,5 @@
 ---
+created: 2026-11-27
 title: Without Drawing a Line
 tags:
   - collaboration

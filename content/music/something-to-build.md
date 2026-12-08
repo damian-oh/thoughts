@@ -1,4 +1,5 @@
 ---
+created: 2026-11-19
 title: Something to Build
 tags:
   - creation

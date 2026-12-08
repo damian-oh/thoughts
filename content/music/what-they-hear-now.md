@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 title: What They Hear Now
 tags:
   - musician

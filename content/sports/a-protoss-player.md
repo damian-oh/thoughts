@@ -1,4 +1,5 @@
 ---
+created: 2026-11-03
 title: A Protoss Player
 tags:
   - starcraft

@@ -1,4 +1,5 @@
 ---
+created: 2026-12-03
 title: A Typo in the Endpoint
 tags:
   - debugging

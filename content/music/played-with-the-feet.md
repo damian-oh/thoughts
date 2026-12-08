@@ -1,4 +1,5 @@
 ---
+created: 2026-12-03
 title: Played with the Feet
 tags:
   - guitar

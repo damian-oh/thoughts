@@ -1,4 +1,5 @@
 ---
+created: 2026-11-28
 title: A Shorter Solo
 tags:
   - guitar

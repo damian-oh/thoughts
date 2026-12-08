@@ -1,4 +1,5 @@
 ---
+created: 2026-10-02
 title: I Thought I Was Done With Music
 tags:
   - identity

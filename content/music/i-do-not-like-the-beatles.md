@@ -1,4 +1,5 @@
 ---
+created: 2026-12-02
 title: I Do Not Like the Beatles
 tags:
   - musician

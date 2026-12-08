@@ -1,4 +1,5 @@
 ---
+created: 2026-11-15
 title: What Came Naturally
 tags:
   - talent

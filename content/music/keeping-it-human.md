@@ -1,4 +1,5 @@
 ---
+created: 2026-08-30
 title: Keeping It Human
 tags:
   - authorship

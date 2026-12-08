@@ -1,4 +1,5 @@
 ---
+created: 2026-11-14
 title: What the Schema Leaves Out
 tags:
   - modelling

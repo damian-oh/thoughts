@@ -1,4 +1,5 @@
 ---
+created: 2026-11-11
 title: The Result I Wanted
 tags:
   - creation

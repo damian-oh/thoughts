@@ -1,4 +1,5 @@
 ---
+created: 2026-07-26
 title: Ground and Gravity
 tags:
   - uncertainty

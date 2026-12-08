@@ -1,4 +1,5 @@
 ---
+created: 2026-12-01
 title: I Like Building Things
 tags:
   - creation

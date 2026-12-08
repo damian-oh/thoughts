@@ -1,4 +1,5 @@
 ---
+created: 2026-11-06
 title: Triple Function
 tags:
   - harmony

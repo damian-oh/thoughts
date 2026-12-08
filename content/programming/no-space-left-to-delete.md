@@ -1,4 +1,5 @@
 ---
+created: 2026-12-02
 title: No Space Left to Delete
 tags:
   - debugging

@@ -1,4 +1,5 @@
 ---
+created: 2026-11-01
 title: Glasses on the Floor
 tags:
   - definition

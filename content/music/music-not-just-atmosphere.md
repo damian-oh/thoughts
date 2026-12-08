@@ -1,4 +1,5 @@
 ---
+created: 2026-12-02
 title: Music, Not Just Atmosphere
 tags:
   - ambient

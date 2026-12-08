@@ -1,4 +1,5 @@
 ---
+created: 2026-07-10
 title: Firmness Without Finality
 tags:
   - uncertainty

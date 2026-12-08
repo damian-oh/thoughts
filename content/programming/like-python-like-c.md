@@ -1,4 +1,5 @@
 ---
+created: 2026-11-05
 title: Like Python, Like C
 tags:
   - craftsmanship

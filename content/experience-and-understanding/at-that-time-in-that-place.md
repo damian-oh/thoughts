@@ -1,4 +1,5 @@
 ---
+created: 2026-10-28
 title: At That Time, In That Place
 tags:
   - experience

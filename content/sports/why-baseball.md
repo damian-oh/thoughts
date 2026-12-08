@@ -1,4 +1,5 @@
 ---
+created: 2026-12-04
 title: Why Baseball
 tags:
   - baseball

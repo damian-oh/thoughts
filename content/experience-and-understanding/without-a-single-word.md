@@ -1,4 +1,5 @@
 ---
+created: 2026-11-16
 title: Without a Single Word
 tags:
   - mathematics

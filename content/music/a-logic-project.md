@@ -1,4 +1,5 @@
 ---
+created: 2026-11-03
 title: A Logic Project
 tags:
   - decision

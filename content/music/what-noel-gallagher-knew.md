@@ -1,4 +1,5 @@
 ---
+created: 2026-10-03
 title: What Noel Gallagher Knew
 tags:
   - knowledge

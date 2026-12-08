@@ -1,4 +1,5 @@
 ---
+created: 2026-12-04
 title: Seventeen Months
 tags:
   - training

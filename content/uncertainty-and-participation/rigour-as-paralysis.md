@@ -1,4 +1,5 @@
 ---
+created: 2026-07-07
 title: Rigour as Paralysis
 tags:
   - uncertainty

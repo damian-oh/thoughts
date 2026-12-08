@@ -1,4 +1,5 @@
 ---
+created: 2026-11-07
 title: Under the Bar
 tags:
   - powerlifting

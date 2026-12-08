@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 title: Between Korean and English
 tags:
   - language

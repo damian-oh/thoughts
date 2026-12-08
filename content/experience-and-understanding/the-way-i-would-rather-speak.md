@@ -1,4 +1,5 @@
 ---
+created: 2026-11-02
 title: The Way I Would Rather Speak
 tags:
   - language

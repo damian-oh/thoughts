@@ -1,4 +1,5 @@
 ---
+created: 2026-11-15
 title: The Sound I Had in Mind
 tags:
   - aphantasia

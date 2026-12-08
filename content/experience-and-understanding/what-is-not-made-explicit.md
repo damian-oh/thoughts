@@ -1,4 +1,5 @@
 ---
+created: 2026-10-02
 title: What Is Not Made Explicit
 tags:
   - aphantasia

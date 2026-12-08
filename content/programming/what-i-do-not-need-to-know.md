@@ -1,4 +1,5 @@
 ---
+created: 2026-11-03
 title: What I Do Not Need to Know
 tags:
   - abstraction

@@ -1,4 +1,5 @@
 ---
+created: 2026-11-21
 title: A Different Kind of Attention
 tags:
   - concentration
