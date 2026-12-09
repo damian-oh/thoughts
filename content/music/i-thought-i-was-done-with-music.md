@@ -32,7 +32,7 @@ When I was younger, I did not distinguish between liking music and wanting music
 
 I thought music was my destiny.
 
-I started classical guitar in my early teens and improved quickly compared with people around my age. By around thirteen, after discovering Oasis, the idea of becoming a musician had become firmly attached to the way I imagined my future. I was drawn not only to the music but also to the way the musicians I admired seemed to approach their lives.
+I started classical guitar in my early teens and improved quickly compared with people around my age. By around thirteen, after discovering [[What Noel Gallagher Knew|Oasis]], the idea of becoming a musician had become firmly attached to the way I imagined my future. I was drawn not only to the music but also to the way the musicians I admired seemed to approach their lives.
 
 Music was not merely something I enjoyed. It was what I was supposed to become.
 
