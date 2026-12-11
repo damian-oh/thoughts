@@ -12,4 +12,4 @@ These notes follow my attempts to distinguish thinking carefully from withholdin
 4. [[Ground and Gravity]]: Separating what can be known exactly from what can only be played as though settled.
 5. [[Weight and Assent]]: The limit case, where assent is complete because nothing is left to interpret.
 6. [[What I Hope to Be Able to Say]]: The hope of accepting a life as a whole, without needing to justify every part of it.
-7. [[I Am Here, Anyway]]: On the evidence I could only gather by living the life I was trying to justify.
+7. [[i-am-here-anyway|I Am Here, Anyway]]: On the evidence I could only gather by living the life I was trying to justify.
