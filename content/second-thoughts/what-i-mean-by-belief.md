@@ -42,7 +42,7 @@ I sometimes envied people who had religious faith.
 
 I do not know how they experienced their faith. What I found remarkable was that they seemed able to hold a firm belief without having to rule out the possibility that it might be disproved.
 
-I still want to believe in something. The desire it is weaker now, and I am not sure whether my reasons are the same.
+I still want to believe in something. The desire is weaker now, and I am not sure whether my reasons are the same.
 
 I began [[The Possibility That I Am Wrong]] with a sentence I would still write today.
 
