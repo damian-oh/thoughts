@@ -23,10 +23,8 @@ I am trying to log what happens: playing music, building software, people I reme
 
 [[programming/index|Programming]]
 
+[[second-thoughts/index|Second Thoughts]]
+
 [[sports/index|Sports]]
 
 [[uncertainty-and-participation/index|Uncertainty and Participation]]
-
----
-
-I also keep [[self-critique-notes|notes on tensions and contradictions]] across these essays to revisit over time.
