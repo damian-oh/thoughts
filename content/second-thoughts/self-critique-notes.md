@@ -59,7 +59,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
 
 5. **Whether I enjoyed writing code itself**
    - [[I Like Building Things]] states that I have "never been particularly interested in writing code itself," while [[Conditions and Boundaries]] recalls enjoying how conditionals, loops, and try-catch blocks worked and combined to produce a result.
-   - Around sixty essays, I tend to use sharp, absolute, or strongly contrasting phrasing (`never`, `every time`, `not particularly`) to make an individual essay's thesis clear. That works well within a single piece, but when many essays are read side by side, those boundaries begin to rub against each other.
+   - Across roughly sixty essays, I tend to use sharp, absolute, or strongly contrasting phrasing (`never`, `every time`, `not particularly`) to make an individual essay's thesis clear. That works well within a single piece, but when many essays are read side by side, those boundaries begin to rub against each other.
 
 ---
 
