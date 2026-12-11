@@ -22,8 +22,8 @@ It is true that as a piece moves from songwriting to arrangement, recording, mix
 
 That habit was visible long before I ever wrote a line of code. When I was preparing for music school entrance exams in South Korea, a teacher once told me something that stayed with me. When I played jazz standards, he said, I grasped the chord progressions and the structure of the piece quickly and accurately, but the content of my solos did not measure up to that understanding. I was comfortable with the framework, even when I struggled with what was supposed to happen inside it.
 
-That is part of why I find where I am now so interesting. I stepped into programming because I thought it matched the way my mind worked, and in many ways it does. Yet I still play music, and spending time in both worlds has made me look back at that earlier period differently.
+That is part of why I find where I am now interesting. I stepped into programming because I thought it matched the way my mind worked, and in many ways it does. Yet I still play music, and spending time in both worlds has made me look back at that earlier period differently.
 
-When I left music behind, [[I Thought I Was Done With Music|hating it at the time]], I thought that what I wanted was not always what was good for me.
+I had pursued music because I loved it, and I eventually came to [[I Thought I Was Done With Music|hate it]] and walked away from it. At the time, I thought that what I wanted might not always be what was good for me.
 
-Now, I find myself wondering whether that was really true.
+Now that I enjoy music again, I find myself wondering whether that was really true.
