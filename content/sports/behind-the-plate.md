@@ -27,7 +27,7 @@ In the first game, I came to the plate for my first at-bat. The opposing pitcher
 
 It hit the fence.
 
-I ran towards first and continued to second. As I approached second base, I noticed that a runner ahead of me had reached third but was hesitating over whether to go home.
+I ran towards first and continued to second. One runner had already crossed home plate, and as I approached second base, I noticed that the runner ahead of me had reached third but was hesitating over whether to go home.
 
 I pointed towards home plate and kept running. He went home, and I reached third safely.
 

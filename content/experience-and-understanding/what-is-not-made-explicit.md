@@ -182,7 +182,7 @@ The second concerns what I should do under incomplete knowledge.
 
 I can regard my understanding as inadequate without thereby justifying inaction.
 
-In practice, this distinction is still unstable. My habit of looking for counterexamples coexists very easily with a rule such as "proceed unless there is sufficient reason not to." I still frequently want missing meanings clarified. I still notice ambiguities that other people seem comfortable ignoring.
+In practice, this distinction is still unstable. My habit of looking for counterexamples coexists all too easily with a rule such as "proceed unless there is sufficient reason not to." I still frequently want missing meanings clarified. I still notice ambiguities that other people seem comfortable ignoring.
 
 But it has at least given me another option.
 

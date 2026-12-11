@@ -32,7 +32,7 @@ In a four-bit system, $+3$ is represented as $0011$. To represent $-3$ using one
    1100
 ```
 
-Or in practice, you invert every bit to form a negative number, turning $+3$ ($0011$) into $-3$ ($1100$). This brings the arithmetic closer to working, but it still leaves two zeros ($0000$ and $1111$) and requires an extra step, an operation called "end-around carry," where any overflow bit must be wrapped around and added back to the lowest bit.
+Or in practice, you invert every bit to form a negative number, turning $+3$ ($0011$) into $-3$ ($1100$). This brings the arithmetic closer to working, but it still leaves two zeros ($0000$ and $1111$) and requires an extra step, an operation called "end-around carry," where any carry-out bit must be wrapped around and added back to the lowest bit.
 
 End-around carry is an additional requirement imposed by the representation.
 
@@ -71,7 +71,7 @@ However, when subtracting a larger positive integer from a smaller one using one
 
 $y + \operatorname{onesComplement}(x) = y + (2^n - 1 - x) = 2^n + (y - x) - 1 = 2^n - 1 - (x - y)$ (where $x$ and $y$ are integers and $x > y > 0$).
 
-An end-around carry occurs $\iff$ the result generates an overflow out of the $n$-th bit, meaning: $\text{Result} \geq 2^n$.
+An end-around carry occurs $\iff$ the result generates a carry-out beyond the $n$-th bit, meaning: $\text{Result} \geq 2^n$.
 
 Because $x > y$ and both are integers, $x - y \geq 1$.
 
@@ -100,7 +100,7 @@ What replaces it is structural convenience.
 
 In a four-bit two's complement system, the leftmost bit acts as a negative weight ($-2^3$, or $-8$), while the remaining bits remain positive ($+4$, $+2$, $+1$). So $1101$ is not "a negative sign followed by 5." It is $-8 + 4 + 0 + 1$, which equals $-3$.
 
-Zero now has only one representation: $0000$. If you invert it ($1111$) and add $1$, you get $10000$. In a four-bit register, the fifth bit overflows and is discarded, leaving $0000$ again.
+Zero now has only one representation: $0000$. If you invert it ($1111$) and add $1$, you get $10000$. In a four-bit register, the carry-out beyond the fourth bit is discarded, leaving $0000$ again.
 
 The real advantage appears when the computer needs to subtract. Instead of subtracting $3$ from $5$, the computer adds $-3$ to $5$:
 
@@ -111,7 +111,7 @@ The real advantage appears when the computer needs to subtract. Instead of subtr
  10010
 ```
 
-Because the register only holds four bits, the leading $1$ overflows the four-bit boundary and is simply dropped.
+Because the register only holds four bits, the carry-out beyond the four-bit boundary is simply dropped.
 
 What remains in the register is $0010$, which is $2$.
 

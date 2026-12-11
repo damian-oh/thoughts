@@ -43,7 +43,7 @@ I had always considered Guardiola an extraordinary manager. Even before City won
 
 Two years later, City reached the Champions League final again.
 
-On the morning of the match in South Korea, I went to Pet Sounds, a bar in Itaewon, with one of my closest friends. He is a saxophonist, and we have known each other since we were seven.
+On the night of the match in South Korea, I went to Pet Sounds, a bar in Itaewon, with one of my closest friends. He is a saxophonist, and we have known each other since we were seven.
 
 City were playing Inter Milan.
 
@@ -65,7 +65,7 @@ Everyone sang along.
 
 I had loved [[What Noel Gallagher Knew|Oasis]] since I was young. I did not become a City supporter because of them, although I began loving Oasis and City around the same period of my life. Over time, my affection for the two had become connected.
 
-That morning, hearing the song in a bar full of people who had just watched the same match, I thought about how long I had been waiting.
+That night, hearing the song in a bar full of people who had just watched the same match, I thought about how long I had been waiting.
 
 Ten years.
 
@@ -93,7 +93,7 @@ I recognize that my relationship with the club is different from that of someone
 
 These days, I do not follow football closely.
 
-I do not know whether the outcome of the proceedings will change what that morning at Pet Sounds means to me. Perhaps it will not. Perhaps I will come to understand it differently afterward.
+I do not know whether the outcome of the proceedings will change what that night at Pet Sounds means to me. Perhaps it will not. Perhaps I will come to understand it differently afterward.
 
 At the time, I was standing beside a friend I had known since childhood, watching a team I had supported for ten years win the Champions League.
 
