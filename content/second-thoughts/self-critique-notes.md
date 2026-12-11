@@ -45,21 +45,21 @@ I do not plan to answer the remaining points all at once. I am recording them he
 
 2. **Shifting uses of "believe"**
    - [[The Possibility That I Am Wrong]] associates *belief* with an absence of doubt and questions whether I believe anything at all, whereas [[Between Korean and English]] explicitly uses *I believe* as a hedging qualifier to soften claims.
-      - Revisited in [[What I Mean by Belief]]
+      - Revisited in [[What I Mean by Belief]].
 
 3. **Guitarist identity**
    - [[I Thought I Was Done With Music]] states that I no longer consider myself a guitarist, while [[A Shorter Solo]] opens with "As a guitarist, I often have to come up with solos."
-      - Revisited in [[The Word I Left Out]]
+      - Revisited in [[The Word I Left Out]].
 
 4. **"Real developer" vs. the Cursor Composer anecdote**
    - [[Like Python, Like C]] argues that neither pragmatic nor C-like development is universally superior, yet reserves the label "real developer" exclusively for the classmate, and the single concrete example offered for his careful scrutiny is opening three PRs with dozens of Cursor Composer commits in under 24 hours.
-      - Revisited in [[The Word I Left Out]]
+      - Revisited in [[The Word I Left Out]].
 
 ### Sharp phrasing and cross-essay friction
 
 5. **Whether I enjoyed writing code itself**
    - [[I Like Building Things]] states that I have "never been particularly interested in writing code itself," while [[Conditions and Boundaries]] recalls enjoying how conditionals, loops, and try-catch blocks worked and combined to produce a result.
-   - Across ~60 essays, I tend to use sharp, absolute, or strongly contrasting phrasing (`never`, `every time`, `not particularly`) to make an individual essay's thesis clear. That works well within a single piece, but when many essays are read side by side, those boundaries begin to rub against each other.
+   - Around sixty essays, I tend to use sharp, absolute, or strongly contrasting phrasing (`never`, `every time`, `not particularly`) to make an individual essay's thesis clear. That works well within a single piece, but when many essays are read side by side, those boundaries begin to rub against each other.
 
 ---
 
