@@ -39,7 +39,7 @@ But how much did I need to know about my life as a whole before I could take par
 
 In [[Control and the Uncontrollable]] and [[Rigour as Paralysis]], I tried to describe how the habit of questioning my beliefs had extended to my feelings, decisions, and life itself. Looking back, I sometimes think I was asking my own life to justify itself before I allowed myself to step into it.
 
-I think of music in particular. For two or three years, I barely listened to music and did not play the guitar at all. At some point, I [[I Thought I Was Done With Music|started playing again]]. I had forgotten how much I could enjoy it.
+I think of music in particular. For a few years, I barely listened to music and did not play the guitar at all. At some point, I [[I Thought I Was Done With Music|started playing again]]. I had forgotten how much I could enjoy it.
 
 I wonder how I would have gathered that evidence if I had waited for it before picking up the guitar.
 
