@@ -10,7 +10,7 @@ aliases:
 
 I would rather be called a good developer than a real one.
 
-During my final semester at Niagara College, I worked on a project with [[Like Python, Like C|one of my classmates]]. Once a feature worked and met the requirements, I was usually ready to move on. He would keep examining the code.
+During my final semester at Niagara College, I worked on a project with [[like-python-like-c|one of my classmates]]. Once a feature worked and met the requirements, I was usually ready to move on. He would keep examining the code.
 
 Sometimes, watching him work, I thought, "That is what a real developer looks like." I did not see either of our approaches as better or worse. Yet I still hesitated to call myself a real one.
 

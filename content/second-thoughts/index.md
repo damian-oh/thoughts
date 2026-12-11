@@ -10,3 +10,4 @@ These notes concern what I discover when I return to my own writing.
 
 - [[Self-Critique Notes]]: An ongoing record of criticisms, apparent inconsistencies, and questions raised about the essays on this site.
 - [[The Word I Left Out]]: On what I mean by the word *real* and the standards I apply to myself.
+- [[What I Mean by Belief]]: On how I use the word **believe* and my desire to believe in something.

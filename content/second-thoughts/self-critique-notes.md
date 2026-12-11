@@ -45,6 +45,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
 
 2. **Shifting uses of "believe"**
    - [[The Possibility That I Am Wrong]] associates *belief* with an absence of doubt and questions whether I believe anything at all, whereas [[Between Korean and English]] explicitly uses *I believe* as a hedging qualifier to soften claims.
+      - Revisited in [[What I Mean by Belief]]
 
 3. **Guitarist identity**
    - [[I Thought I Was Done With Music]] states that I no longer consider myself a guitarist, while [[A Shorter Solo]] opens with "As a guitarist, I often have to come up with solos."
