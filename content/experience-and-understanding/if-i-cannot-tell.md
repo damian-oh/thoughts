@@ -13,7 +13,7 @@ I sometimes say that if I could not tell Coke and Sprite apart with my eyes clos
 
 It is a joke, of course, but it shows how I feel about blind tests. When a distinction is supposed to be about how something tastes or sounds, I do not think it means much to me if I cannot perceive it without knowing what I am tasting or hearing beforehand.
 
-I am reminded of this whenever I watch blind test videos on YouTube. Whether the comparison is between instruments, gear, or audio formats, I never feel confident that I could tell them apart.
+I am reminded of this whenever I watch blind test videos on YouTube. Whether the comparison is between instruments, [[Played with the Feet|gear]], or audio formats, I never feel confident that I could tell them apart.
 
 Consider the difference between rosewood and maple fretboards. How they feel under the fingers is a different matter, and a guitarist might prefer one over the other. Identifying the material by sound alone, however, seems very difficult.
 

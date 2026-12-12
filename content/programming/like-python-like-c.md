@@ -69,4 +69,4 @@ Yet if I could return to that final semester and choose how to work again, I thi
 
 I would not want to become the kind of developer he was.
 
-But I would still look at him and think, "That is what a real developer looks like."
+But I would still look at him and think, "That is what [[The Word I Left Out|a real developer]] looks like."

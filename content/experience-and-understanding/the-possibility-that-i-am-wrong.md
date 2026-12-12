@@ -9,7 +9,7 @@ aliases:
   - /the-possibility-that-i-am-wrong
 ---
 
-I am not sure that I believe anything.
+I am not sure that I [[What I Mean by Belief|believe anything]].
 
 That sentence sounds more dramatic than I intend it to be. I do not mean that I actively reject every proposition, or that I have somehow escaped the practical necessity of taking things to be true.
 

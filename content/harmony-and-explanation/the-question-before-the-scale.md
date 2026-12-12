@@ -10,7 +10,7 @@ aliases:
 
 I have studied jazz harmony for many years. During that time, I learned various approaches to choosing scales for improvisation over chord progressions.
 
-One familiar convention is to use the Lydian dominant scale over a tritone substitution. For example, in a `Dm7 - G7 - Cmaj7` progression in C major, the `G7` chord can be replaced by `Db7`. A commonly recommended scale over `Db7` is Db Lydian dominant, the fourth mode of Ab melodic minor.
+One familiar convention is to use the [[Triple Function|Lydian dominant scale over a tritone substitution]]. For example, in a `Dm7 - G7 - Cmaj7` progression in C major, the `G7` chord can be replaced by `Db7`. A commonly recommended scale over `Db7` is Db Lydian dominant, the fourth mode of Ab melodic minor.
 
 I knew this association, but I became curious about why that particular scale was considered appropriate. I could explain how the scale was constructed. I could identify the notes it contained and describe their intervals relative to the chord. But those descriptions did not explain why I should choose it.
 
