@@ -52,7 +52,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
       - Revisited in [[The Word I Left Out]].
 
 4. **"Real developer" vs. the Cursor Composer anecdote**
-   - [[Like Python, Like C]] argues that neither pragmatic nor C-like development is universally superior, yet reserves the label "real developer" exclusively for the classmate, and the single concrete example offered for his careful scrutiny is opening three PRs with dozens of Cursor Composer commits in under 24 hours.
+   - [[like-python-like-c|Like Python, Like C]] argues that neither pragmatic nor C-like development is universally superior, yet reserves the label "real developer" exclusively for the classmate, and the single concrete example offered for his careful scrutiny is opening three PRs with dozens of Cursor Composer commits in under 24 hours.
       - Revisited in [[The Word I Left Out]].
 
 ### Sharp phrasing and cross-essay friction
