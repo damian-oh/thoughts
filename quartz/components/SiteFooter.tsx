@@ -8,6 +8,14 @@ export default (() => {
         <span>© {new Date().getFullYear()} Damian Oh</span>
         <span>
           <span aria-hidden="true">· </span>
+          <a href="https://damianoh.com">Portfolio</a>
+        </span>
+        <span>
+          <span aria-hidden="true">· </span>
+          <a href="https://github.com/damian-oh">GitHub</a>
+        </span>
+        <span>
+          <span aria-hidden="true">· </span>
           <a href="/index.xml" type="application/rss+xml">
             RSS
           </a>
