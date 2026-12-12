@@ -137,7 +137,7 @@ plugins:
     enabled: true
     options:
       enableSiteMap: true
-      enableRSS: true
+      enableRSS: false # EssayRSS in quartz.ts owns /index.xml
   - source: github:quartz-community/favicon
     enabled: true
   - source: github:quartz-community/og-image

@@ -1,6 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import SiteFooter from "./quartz/components/SiteFooter"
 import SeriesNavigation from "./quartz/components/SeriesNavigation"
+import { EssayRSS } from "./quartz/plugins/emitters/essayRss"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 
 const config = await loadQuartzConfig()
@@ -20,3 +21,4 @@ for (const [pageType, pageLayout] of Object.entries(layout.byPageType)) {
 config.plugins.emitters = config.plugins.emitters.map((emitter) =>
   emitter.name === "PageTypeDispatcher" ? PageTypeDispatcher(layout) : emitter,
 )
+config.plugins.emitters.push(EssayRSS())
