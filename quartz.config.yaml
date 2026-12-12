@@ -185,6 +185,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 20
+      condition: not-index
   - source: github:quartz-community/tag-list
     enabled: true
     layout:
@@ -284,6 +285,7 @@ layout:
     folder:
       exclude:
         - reader-mode
+        - content-meta
       positions:
         right: []
     tag:
