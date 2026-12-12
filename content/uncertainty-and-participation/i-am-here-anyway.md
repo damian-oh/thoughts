@@ -9,7 +9,7 @@ aliases:
   - /i-am-here-anyway
 ---
 
-I asked Gemini 4 Neon to read the essays on this site and tell me what Bertrand Russell might have made of them. Towards the end of the reply, Gemini imagined Russell addressing me directly. The following passage is translated from Korean.
+I asked Gemini 4 Neon to read the essays on this site and tell me what Bertrand Russell might have made of them. Toward the end of the reply, Gemini imagined Russell addressing me directly. The following passage is translated from Korean.
 
 > No theorem can tell you in advance whether your life is worth living. You reach that verdict only after you have loved, learned, and taken part in it. You have already gathered some very good evidence through your father, your music, and the memories you hold dear. Why, then, do you still feel you need more proof?
 

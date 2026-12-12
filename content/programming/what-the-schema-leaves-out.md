@@ -41,7 +41,7 @@ Yet I found the distinction worth considering.
 
 The database contained information about chords, but it did not contain every possible interpretation of them. More importantly, some of what it contained was already an interpretation.
 
-A value such as `parent_mode` looked like an ordinary property of a chord. In the program, it was treated much like its position in a sequence. But assigning a mode to a chord involved a different kind of judgement.
+A value such as `parent_mode` looked like an ordinary property of a chord. In the program, it was treated much like its position in a sequence. But assigning a mode to a chord involved a different kind of judgment.
 
 Once I had stored the value, the program could use it consistently. That consistency did not establish the correctness of the interpretation. Nor did it make the schema useless.
 

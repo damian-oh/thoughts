@@ -19,7 +19,7 @@ For the drums, I used [Logic Pro](https://www.apple.com/ca/logic-pro/). I though
 
 There was also an acoustic piano part. Our ensemble had included an excellent jazz pianist, and working out that part myself turned out to be more difficult than I had expected.
 
-Towards the end of the song, there was a synthesizer part intended for its sonic effect. I used [Serum](https://xferrecords.com/products/serum-2), starting with a sawtooth waveform and applying double-stacked LFOs to the filter to create movement in the sound. The original part had been handled by another ensemble member who made electronic music. I thought his work was much better than mine.
+Toward the end of the song, there was a synthesizer part intended for its sonic effect. I used [Serum](https://xferrecords.com/products/serum-2), starting with a sawtooth waveform and applying double-stacked LFOs to the filter to create movement in the sound. The original part had been handled by another ensemble member who made electronic music. I thought his work was much better than mine.
 
 Eventually, I had an arrangement that I could use for the performance. I was somewhat satisfied with it. There were things I could have done better, but apart from the bass, most of the parts were made with built-in virtual instruments or Serum. I did not think spending much more time adjusting them would make a substantial difference.
 

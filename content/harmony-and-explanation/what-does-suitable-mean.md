@@ -46,7 +46,7 @@ ChatGPT formulated a provisional hypothesis:
 
 *A pitch collection's suitability within a harmonic context is partly determined by the extent to which it permits horizontal melodic development without imposing conflicting vertical harmonic demands.*
 
-I found the idea worth investigating, but I was not convinced that fewer constraints necessarily meant greater musical freedom. A restriction might obstruct an idea I wanted to develop. But it might also lead me towards possibilities I would not otherwise have considered.
+I found the idea worth investigating, but I was not convinced that fewer constraints necessarily meant greater musical freedom. A restriction might obstruct an idea I wanted to develop. But it might also lead me toward possibilities I would not otherwise have considered.
 
 Nor had the experiment established that melodic freedom determines suitability. I had played different improvisations with different pitch collections. I had not controlled their melodic contours, rhythms, phrasing, or other musical decisions. My growing comfort with C Locrian might also have reflected familiarity with the sound rather than any change in its harmonic suitability.
 

@@ -39,7 +39,7 @@ The project continued, and we eventually completed it without any major conflict
 
 Between the two of us, we had written most of the code. I also handled the presentation and documentation.
 
-Looking back, I do not think our different approaches were necessarily incompatible. We were working towards the same goal, but we seemed to have different ideas about when a piece of work was finished.
+Looking back, I do not think our different approaches were necessarily incompatible. We were working toward the same goal, but we seemed to have different ideas about when a piece of work was finished.
 
 For me, meeting the requirements was usually a good reason to move on, provided I had no specific reason to believe something was wrong.
 
@@ -51,7 +51,7 @@ I cannot say that my decisions were always better than his, or that his were alw
 
 Some time after graduation, I told him that I had noticed a difference between us. I said that I coded like Python, while he coded like C.
 
-It was not a technical comparison of the two languages. I was trying to describe something about our attitudes towards programming.
+It was not a technical comparison of the two languages. I was trying to describe something about our attitudes toward programming.
 
 I was comfortable relying on an [[What I Do Not Need to Know|abstraction]] once it did what I needed. He seemed less willing to consider something finished because it worked, continuing to question its assumptions and look for problems that had not yet appeared.
 

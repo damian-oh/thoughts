@@ -14,7 +14,7 @@ At the time, I was also working remotely for a company in South Korea. Another d
 
 The exam required us to implement various features, including images, animations, navigation, and event handling. When it began, I read through the requirements one by one and started writing the code. I worked through the tasks without much difficulty and finished the exam.
 
-Afterwards, the professor approached me.
+Afterward, the professor approached me.
 
 "I was watching you the whole time, and that was pure beauty."
 

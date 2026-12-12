@@ -13,7 +13,7 @@ I was better at football than baseball, but baseball was my favourite sport.
 
 I played catcher.
 
-There was something I liked about being the only player on defence facing the other direction. While the rest of the field looked towards home plate, I looked out at them. I could see the pitcher, the infielders, and the outfielders from behind the batter.
+There was something I liked about being the only player on defence facing the other direction. While the rest of the field looked toward home plate, I looked out at them. I could see the pitcher, the infielders, and the outfielders from behind the batter.
 
 But what I enjoyed most was the responsibility that came with the position.
 
@@ -27,13 +27,13 @@ In the first game, I came to the plate for my first at-bat. The opposing pitcher
 
 It hit the fence.
 
-I ran towards first and continued to second. One runner had already crossed home plate, and as I approached second base, I noticed that the runner ahead of me had reached third but was hesitating over whether to go home.
+I ran toward first and continued to second. One runner had already crossed home plate, and as I approached second base, I noticed that the runner ahead of me had reached third but was hesitating over whether to go home.
 
-I pointed towards home plate and kept running. He went home, and I reached third safely.
+I pointed toward home plate and kept running. He went home, and I reached third safely.
 
 It was a two-run triple.
 
-I cannot remember many details about the rest of that play, but I remember the runner hesitating and my pointing towards home. It was a good way to begin a tournament.
+I cannot remember many details about the rest of that play, but I remember the runner hesitating and my pointing toward home. It was a good way to begin a tournament.
 
 Later in the same game, I had quite a different experience behind the plate.
 

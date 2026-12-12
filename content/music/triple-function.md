@@ -31,7 +31,7 @@ But that was not what interested me.
 
 I had learned to identify harmonic functions and apply chord scales within an established theoretical framework. My professor had taken something familiar and suggested looking at it from a different direction.
 
-At the time, I simply admired the perspective. Afterwards, I began looking more closely at the things harmony theory attempted to describe.
+At the time, I simply admired the perspective. Afterward, I began looking more closely at the things harmony theory attempted to describe.
 
 I spent some time going through the material again, reconsidering concepts I had previously accepted without much difficulty. I still liked the way harmony theory approached music. Its classifications were useful, and its explanations often helped me understand relationships I could hear but had not yet identified.
 

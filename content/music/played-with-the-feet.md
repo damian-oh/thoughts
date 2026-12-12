@@ -13,7 +13,7 @@ When I have conversations about gear with fellow musicians, I sometimes joke tha
 
 I almost never play guitar without a compressor. I keep it on whenever possible, even when I am improvising, simply because I want my dynamic range under control. There are times when I skip it during practice or a casual jam, but whenever I am playing seriously, it is always there.
 
-My setup itself is simple. I use a [POD HD500X](https://cdn.line6.com/legacy/podhd500x), an old and inexpensive multi-effects unit. I keep using it because I do not feel that it is lacking anything I need. I have no plans to buy analogue stompboxes in the future. They are less convenient, and since I enjoy experimenting with different sounds, a multi-effects unit suits me better.
+My setup itself is simple. I use a [POD HD500X](https://cdn.line6.com/legacy/podhd500x), an old and inexpensive multi-effects unit. I keep using it because I do not feel that it is lacking anything I need. I have no plans to buy analog stompboxes in the future. They are less convenient, and since I enjoy experimenting with different sounds, a multi-effects unit suits me better.
 
 The same practicality applies to the guitar itself. After moving to Canada, I bought a [PRS SE NF3](https://prsguitars.com/electrics/model/se_nf3_maple). Before that, I had mostly played hollow-body guitars and Telecasters, so it was a change for me. It turned out to be the most satisfying guitar I have ever bought, even more so than the [[The Sound I Had in Mind|ES-335]] I played for ten years.
 
