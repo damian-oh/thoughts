@@ -10,7 +10,7 @@ import { StaticResources } from "../../util/resources"
 import { render } from "preact-render-to-string"
 import { fromHtml } from "hast-util-from-html"
 import { Root as HtmlRoot } from "hast"
-import { buildCanonicalLinkTargets } from "../../util/canonical"
+import { buildCanonicalLinkTargets, createOutgoingLinkNormalizer } from "../../util/canonical"
 
 function getPageTypes(ctx: BuildCtx): QuartzPageTypePluginInstance[] {
   return (ctx.cfg.plugins.pageTypes ?? []) as unknown as QuartzPageTypePluginInstance[]
@@ -160,6 +160,7 @@ function populateVirtualPageHtmlAst(
 export const PageTypeDispatcher: QuartzEmitterPlugin<Partial<DispatcherOptions>> = (userOpts) => {
   const defaults = userOpts?.defaults ?? {}
   const byPageType = userOpts?.byPageType ?? {}
+  const normalizeOutgoingLinks = createOutgoingLinkNormalizer()
 
   return {
     name: "PageTypeDispatcher",
@@ -167,6 +168,8 @@ export const PageTypeDispatcher: QuartzEmitterPlugin<Partial<DispatcherOptions>>
       const pageTypes = getPageTypes(ctx)
       return collectComponents(pageTypes, defaults, byPageType)
     },
+    // Watch mode also uses this pass. An edit or deletion can change backlinks on
+    // untouched pages, while the parser still only processes changed Markdown.
     async *emit(ctx, content, resources) {
       const pageTypes = [...getPageTypes(ctx)].sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0))
       const cfg = ctx.cfg.configuration
@@ -178,7 +181,7 @@ export const PageTypeDispatcher: QuartzEmitterPlugin<Partial<DispatcherOptions>>
       )
 
       // Ensure trie is available for components that need folder hierarchy (e.g. FolderContent)
-      ctx.trie ??= trieFromAllFiles(allFiles)
+      ctx.trie = trieFromAllFiles(allFiles)
 
       // Phase 1: Generate all virtual pages first so their data is available in allFiles
       // for transclude resolution in renderPage (e.g. ![[file.canvas]], ![[file.base]])
@@ -214,108 +217,15 @@ export const PageTypeDispatcher: QuartzEmitterPlugin<Partial<DispatcherOptions>>
       // The vfile.data objects are shared by reference, so htmlAst set on earlier
       // entries becomes visible to later entries in the same pass.
       const allFilesWithVirtual = [...allFiles, ...virtualEntries.map((ve) => ve.vfile.data)]
+      const canonicalLinkTargets = buildCanonicalLinkTargets(allFilesWithVirtual)
+      normalizeOutgoingLinks(allFilesWithVirtual, canonicalLinkTargets)
 
       // Render Body components to populate htmlAst for transclusion
       populateVirtualPageHtmlAst(virtualEntries, ctx, allFilesWithVirtual, resources)
-      const canonicalLinkTargets = buildCanonicalLinkTargets(allFilesWithVirtual)
 
       // Phase 2: Emit regular pages (with virtual page data available for transclusion)
       for (const [tree, file] of content) {
         const slug = file.data.slug!
-        const fileData = file.data
-        for (const pt of pageTypes) {
-          if (pt.match({ slug, fileData, cfg })) {
-            const layout = resolveLayout(pt, defaults, byPageType)
-            yield emitPage(
-              ctx,
-              slug,
-              tree,
-              fileData,
-              allFilesWithVirtual,
-              layout,
-              resources,
-              canonicalLinkTargets,
-              treeTransforms,
-            )
-            break
-          }
-        }
-      }
-
-      // Phase 3: Emit virtual pages
-      for (const ve of virtualEntries) {
-        yield emitPage(
-          ctx,
-          ve.vpSlug,
-          ve.tree,
-          ve.vfile.data,
-          allFilesWithVirtual,
-          ve.layout,
-          resources,
-          canonicalLinkTargets,
-          treeTransforms,
-        )
-      }
-    },
-    async *partialEmit(ctx, content, resources, changeEvents) {
-      const pageTypes = [...getPageTypes(ctx)].sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0))
-      const cfg = ctx.cfg.configuration
-      const allFiles = content.map((c) => c[1].data)
-
-      // Collect tree transforms from all page type plugins
-      const treeTransforms: TreeTransform[] = pageTypes.flatMap(
-        (pt) => pt.treeTransforms?.(ctx) ?? [],
-      )
-
-      // Rebuild trie on partial emit to reflect file changes
-      ctx.trie = trieFromAllFiles(allFiles)
-
-      const changedSlugs = new Set<string>()
-      for (const changeEvent of changeEvents) {
-        if (!changeEvent.file) continue
-        if (changeEvent.type === "add" || changeEvent.type === "change") {
-          changedSlugs.add(changeEvent.file.data.slug!)
-        }
-      }
-
-      // Phase 1: Generate all virtual pages first so their data is available in allFiles
-      const virtualEntries: Array<{
-        tree: ProcessedContent[0]
-        vfile: ProcessedContent[1]
-        layout: FullPageLayout
-        vpSlug: FullSlug
-      }> = []
-      for (const pt of pageTypes) {
-        if (!pt.generate) continue
-        const virtualPages = pt.generate({ content, cfg, ctx })
-        const layout = resolveLayout(pt, defaults, byPageType)
-        for (const vp of virtualPages) {
-          const vpSlug = vp.slug as FullSlug
-          const vpRelativePath = (vpSlug + ".md") as FilePath
-          const [tree, vfile] = defaultProcessedContent({
-            slug: vpSlug,
-            relativePath: vpRelativePath,
-            frontmatter: { title: vp.title, tags: [] },
-            ...vp.data,
-          })
-          if (vpSlug !== "404") {
-            ctx.virtualPages.push([tree, vfile])
-          }
-          virtualEntries.push({ tree, vfile, layout, vpSlug })
-        }
-      }
-
-      const allFilesWithVirtual = [...allFiles, ...virtualEntries.map((ve) => ve.vfile.data)]
-
-      // Render Body components to populate htmlAst for transclusion
-      populateVirtualPageHtmlAst(virtualEntries, ctx, allFilesWithVirtual, resources)
-      const canonicalLinkTargets = buildCanonicalLinkTargets(allFilesWithVirtual)
-
-      // Phase 2: Emit changed regular pages
-      for (const [tree, file] of content) {
-        const slug = file.data.slug!
-        if (!changedSlugs.has(slug)) continue
-
         const fileData = file.data
         for (const pt of pageTypes) {
           if (pt.match({ slug, fileData, cfg })) {

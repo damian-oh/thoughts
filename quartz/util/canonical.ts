@@ -1,6 +1,6 @@
 import type { Root } from "hast"
 import type { QuartzPluginData } from "../plugins/vfile"
-import { FullSlug, joinSegments, pathToRoot, simplifySlug } from "./path"
+import { FullSlug, joinSegments, pathToRoot, SimpleSlug, simplifySlug } from "./path"
 
 /** The public page URL, using the same slug convention as the sitemap. */
 export function canonicalPageUrl(baseUrl: string | undefined, slug: FullSlug): string | undefined {
@@ -47,6 +47,29 @@ export function buildCanonicalLinkTargets(
     if (slug !== null && !targets.has(pathname)) targets.set(pathname, slug)
   }
   return targets
+}
+
+/** Resolve the links shared by Backlinks, series navigation and the graph's content index. */
+export function createOutgoingLinkNormalizer() {
+  // Watch mode reuses unchanged files. Re-resolve their original links when aliases change.
+  const crawled = new WeakMap<QuartzPluginData, SimpleSlug[]>()
+
+  return (pages: readonly QuartzPluginData[], targets: ReadonlyMap<string, FullSlug>) => {
+    for (const page of pages) {
+      if (!page.links?.length) continue
+      const original = crawled.get(page) ?? page.links
+      crawled.set(page, original)
+
+      const links = new Set<SimpleSlug>()
+      for (const link of original) {
+        // CrawlLinks already resolved relative paths and stripped anchors.
+        const path = link === "/" ? "/" : "/" + encodeURI(link)
+        const target = targets.get(path)
+        links.add(target ? simplifySlug(target) : link)
+      }
+      page.links = [...links]
+    }
+  }
 }
 
 /** Bypass known redirect aliases without changing the source notes. */

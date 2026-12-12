@@ -2,8 +2,13 @@ import test, { describe } from "node:test"
 import assert from "node:assert/strict"
 import type { Element, Root } from "hast"
 import type { QuartzPluginData } from "../plugins/vfile"
-import type { FullSlug } from "./path"
-import { buildCanonicalLinkTargets, canonicalPageUrl, normalizeCanonicalLinks } from "./canonical"
+import type { FullSlug, SimpleSlug } from "./path"
+import {
+  buildCanonicalLinkTargets,
+  canonicalPageUrl,
+  createOutgoingLinkNormalizer,
+  normalizeCanonicalLinks,
+} from "./canonical"
 
 describe("canonicalPageUrl", () => {
   test("matches sitemap URLs, including encoded paths and base directories", () => {
@@ -29,6 +34,56 @@ describe("canonicalPageUrl", () => {
   test("does not canonicalize 404 pages or invent a hostname", () => {
     assert.equal(canonicalPageUrl(undefined, "index" as FullSlug), undefined)
     assert.equal(canonicalPageUrl("example.com", "404" as FullSlug), undefined)
+  })
+})
+
+describe("outgoing links for backlinks and the graph", () => {
+  function page(slug: string, aliases: string[] = []): QuartzPluginData {
+    return { slug: slug as FullSlug, aliases: aliases as FullSlug[] }
+  }
+
+  test("resolves aliases in reading order and deduplicates canonical targets", () => {
+    const source = page("index")
+    source.links = ["jam", "music", "music/jam", "café", "music/", "/"] as SimpleSlug[]
+    const pages = [
+      source,
+      page("music/index", ["music"]),
+      page("music/jam", ["jam"]),
+      page("music/café", ["café"]),
+    ]
+    const normalize = createOutgoingLinkNormalizer()
+    normalize(pages, buildCanonicalLinkTargets(pages))
+    assert.deepEqual(source.links, ["music/jam", "music/", "music/café", "/"])
+  })
+
+  test("keeps unknown and ambiguous destinations and prefers real pages", () => {
+    const source = page("music/source")
+    source.links = ["missing", "shared", "direct", "music/old"] as SimpleSlug[]
+    const pages = [
+      source,
+      page("music/first", ["shared", "direct", "./old"]),
+      page("music/second", ["shared"]),
+      page("direct"),
+    ]
+    const normalize = createOutgoingLinkNormalizer()
+    normalize(pages, buildCanonicalLinkTargets(pages))
+    assert.deepEqual(source.links, ["missing", "shared", "direct", "music/first"])
+  })
+
+  test("re-resolves unchanged sources after alias edits, renames and deletions", () => {
+    const source = page("music/source")
+    source.links = ["jam", "music/jam"] as SimpleSlug[]
+    const normalize = createOutgoingLinkNormalizer()
+    function rebuild(...targets: QuartzPluginData[]) {
+      const pages = [source, ...targets]
+      normalize(pages, buildCanonicalLinkTargets(pages))
+      return source.links
+    }
+
+    assert.deepEqual(rebuild(page("music/jam", ["jam"])), ["music/jam"])
+    assert.deepEqual(rebuild(page("music/jam", ["new"])), ["jam", "music/jam"])
+    assert.deepEqual(rebuild(page("music/renamed", ["jam"])), ["music/renamed", "music/jam"])
+    assert.deepEqual(rebuild(), ["jam", "music/jam"])
   })
 })
 
