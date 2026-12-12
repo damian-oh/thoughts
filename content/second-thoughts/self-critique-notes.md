@@ -42,6 +42,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
 
 1. **Satisfaction with improvisation (chronological clash)**
    - [[I Thought I Was Done With Music]] states that I still avoid improvisation and have never improvised and been satisfied with what I played. Yet [[The Second Jam]] states that I was satisfied with what I contributed and with all of my subsequent performances. [[Wrong Notes and Backspace]] says I now seek out improvisation on purpose while still remaining unsatisfied.
+      - Revisited in [[What I Played]].
 
 2. **Shifting uses of "believe"**
    - [[The Possibility That I Am Wrong]] associates *belief* with an absence of doubt and questions whether I believe anything at all, whereas [[Between Korean and English]] explicitly uses *I believe* as a hedging qualifier to soften claims.
