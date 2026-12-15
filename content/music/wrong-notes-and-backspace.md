@@ -37,3 +37,9 @@ I do not quite know how I arrive at those lines, but every now and then, I find 
 I still prefer worlds where I can revise things before letting them go. If I had to choose, I would still take the backspace.
 
 But the `Gm7-C7(9)` keeps ringing whether the previous bar worked out or not, and for now, I want to keep playing [[What They Hear Now|G Dorian]] rather than G minor pentatonic over the next changes.
+
+---
+
+You can watch me improvise below.
+
+[Hey Joe - Watch on YouTube](https://youtu.be/X7jpJyJcOYI?si=gLKWpM53DcwMQDor)
