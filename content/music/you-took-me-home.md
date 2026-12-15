@@ -70,3 +70,9 @@ I jumped around and danced. I do not always do that at shows. For some reason, I
 I enjoyed myself.
 
 It was a good night.
+
+---
+
+You can watch me play the C minor blues solo below.
+
+[Watch on YouTube](https://youtu.be/rozdZqxnO54?si=RQoCO6kI3g0gqa-2)
