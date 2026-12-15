@@ -15,6 +15,7 @@ I studied music, wanted to leave it, and eventually started playing again. These
 - [[A Shorter Solo]]: On shortening guitar solos to better serve the song.
 - [[Played with the Feet]]: On my preferences in guitar gear and what I consider part of the instrument.
 - [[What Came Naturally]]: Reconsidering my own judgment about musical talent.
+- [[You Took Me Home]]: Two conversations after a performance I was unhappy with, and a night I enjoyed.
 
 ## Making and Method
 
