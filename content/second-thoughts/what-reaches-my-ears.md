@@ -2,8 +2,8 @@
 created: 2026-12-16
 title: What Reaches My Ears
 tags:
-  - music
   - listening
+  - creation
   - value
 aliases:
   - /what-reaches-my-ears
@@ -27,7 +27,7 @@ I went back to see what else I had written about a song and its biography.
 
 I am less comfortable with that last sentence.
 
-In 2019, during my first year at Howon University, I took the lead in arranging the Beatles' *[[Something to Build|She's Leaving Home]]* for our ensemble. I had a specific idea of what I wanted to do with it. I wanted to make it sound like [[music-not-just-atmosphere|Sigur Rós]].
+In 2019, during my first year at Howon University, I took the lead in arranging the Beatles' *[[Something to Build|She's Leaving Home]]* for our ensemble. I had a specific idea of what I wanted to do with it. I wanted to make it sound like Sigur Rós.
 
 I played the guitar with a bow.
 
@@ -81,7 +81,7 @@ But I had written *what the song is worth once it reaches our ears*. I had littl
 
 I had been thinking about what I valued as a listener. Later in the conversation, I was asked what I valued about being the person who made the music.
 
-In *Music, Not Just Atmosphere*, I wrote about Jóhann Jóhannsson, Ólafur Arnalds, and Sigur Rós.
+In [[music-not-just-atmosphere|Music, Not Just Atmosphere]], I wrote about Jóhann Jóhannsson, Ólafur Arnalds, and Sigur Rós.
 
 > I want to become better at making the choices that turn the sounds I like into the music I want to hear.
 
