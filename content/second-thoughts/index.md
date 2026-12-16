@@ -12,3 +12,4 @@ These notes concern what I discover when I return to my own writing.
 - [[The Word I Left Out]]: On what I mean by the word *real* and the standards I apply to myself.
 - [[What I Mean by Belief]]: On how I use the word *believe* and my desire to believe in something.
 - [[What I Played]]: On judging my own improvisation and learning to be a little kinder to myself.
+- [[What Reaches My Ears]]: On what I value in listening to music and what I might still value in making it.

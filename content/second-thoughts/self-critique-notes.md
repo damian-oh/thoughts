@@ -21,6 +21,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
 1. **Result-only formalism ("a song does not owe us a biography") vs. deep reliance on context, narrative, and human presence**
    - [[Keeping It Human]], [[The Result I Wanted]], and [[Without Drawing a Line]] advance a strong result-oriented position: what matters is whether the outcome is good, not who made it or how.
    - Yet the moments that move me most deeply all depend on the maker's biography, narrative, or process. [[What They Hear Now]] attributes my affection for *Human Nature* less to the music itself than to Miles Davis's attitude and choice; [[Not Yet]] describes being moved by NELL's *Only One* specifically because it came from Kim Jong-wan after decades of earlier despair; and [[Something to Build]] assigns value to an admittedly inferior solo arrangement simply because I made it myself.
+      - Revisited in [[What Reaches My Ears]].
 
 2. **Counterexample-driven rigour vs. disappearing skepticism around AI**
    - [[What Is Not Made Explicit]] and [[The Possibility That I Am Wrong]] define understanding in terms of being able to make something explicit, and present hunting for counterexamples and failure conditions as a core intellectual habit.
