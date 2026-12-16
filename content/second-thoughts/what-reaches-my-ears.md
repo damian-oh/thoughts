@@ -59,7 +59,7 @@ I have been thinking about my second answer.
 
 Recently, I tried to recreate the arrangement for another show. I borrowed a bass from a friend and recorded the part myself. I had little trouble playing the notes. I also had little trouble deciding that I preferred what our bassist had played in 2019.
 
-Suppose the two recordings in the question were played for me. In both, I would hear a bass part I liked considerably more than my own. If someone asked me to identify our bassist's performance by ear, I would have no way of doing so.
+Suppose the two recordings in the question were played for me. In both, I would hear a bass part I liked more than my own. If someone asked me to identify our bassist's performance by ear, I would have no way of doing so.
 
 Now suppose someone told me which one was his.
 
