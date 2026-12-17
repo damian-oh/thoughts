@@ -13,3 +13,4 @@ These notes concern what I discover when I return to my own writing.
 - [[What I Mean by Belief]]: On how I use the word *believe* and my desire to believe in something.
 - [[What I Played]]: On judging my own improvisation and learning to be a little kinder to myself.
 - [[What Reaches My Ears]]: On what I value in listening to music and what I might still value in making it.
+- [[isnt-that-the-same-thing|Isn't That the Same Thing?]]: On a phone call with a friend and how consistently I apply my skepticism to AI.

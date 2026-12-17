@@ -26,6 +26,7 @@ I do not plan to answer the remaining points all at once. I am recording them he
 2. **Counterexample-driven rigour vs. disappearing skepticism around AI**
    - [[What Is Not Made Explicit]] and [[The Possibility That I Am Wrong]] define understanding in terms of being able to make something explicit, and present hunting for counterexamples and failure conditions as a core intellectual habit.
    - Whenever AI enters the picture, however, that standard relaxes across the board. In [[Without Drawing a Line]], the condition "as long as no one is harmed and the result is good" receives no counterexample-testing regarding copyright, labour, or cognitive offloading. In [[I Like Building Things]] and [[A Typo in the Endpoint]], I state that I still want to understand what I am building while immediately stopping hand-coding and brushing past the risk of systems "beyond human comprehension." [[The Result I Wanted]] likewise treats an AI vocal as a neutral "abstraction."
+      - Revisited in [[isnt-that-the-same-thing|Isn't That the Same Thing?]]
 
 3. **Renouncing deterministic rules in music, then launching a foundational derivation project**
    - [[Ground and Gravity]] and [[Triple Function]] conclude that searching for deterministic or foundational rules in popular music and jazz fails to settle musical choices.
