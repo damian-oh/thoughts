@@ -18,6 +18,7 @@ These notes concern experiences I have had trouble describing or understanding.
 
 - [[The Way I Would Rather Speak]]: A growing preference for kindness over cynicism, without abandoning independent judgment.
 - [[Between Korean and English]]: Observing how my writing changes when moving between Korean and English.
+- [[Jondaetmal]]: On honorifics, English pronouns, and a few lines of Python.
 - [[Without a Single Word]]: Discovering a different way to express the same mathematical reasoning.
 - [[A Conversation After the Show]]: A conversation that remained worthwhile without reaching a conclusion.
 
