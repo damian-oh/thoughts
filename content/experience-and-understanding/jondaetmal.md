@@ -91,7 +91,7 @@ In that sentence, I had added the honorific suffix *님* to ChatGPT's name and u
 
 Neither appears in the English translation.
 
-Towards the end of our discussion, ChatGPT asked me whether I would use *jondaetmal* with a simple Python program.
+Toward the end of our discussion, ChatGPT asked me whether I would use *jondaetmal* with a simple Python program.
 
 ```python
 while True:
