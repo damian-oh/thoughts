@@ -16,6 +16,10 @@ export default (() => {
         </span>
         <span>
           <span aria-hidden="true">· </span>
+          <a href="mailto:damian@damianoh.com">Email</a>
+        </span>
+        <span>
+          <span aria-hidden="true">· </span>
           <a href="/index.xml" type="application/rss+xml">
             RSS
           </a>
