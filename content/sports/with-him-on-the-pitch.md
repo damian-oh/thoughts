@@ -37,7 +37,7 @@ When I played football in school, I had a teammate who seemed to spend most of e
 
 When we were choosing our squad for a tournament, the other players wanted to leave him out. They thought he lacked technique, speed, and physical strength.
 
-To be honest, I thought so, too. Still, I liked his attitude towards the game. I kept insisting that we should include him, but everyone else disagreed.
+To be honest, I thought so, too. Still, I liked his attitude toward the game. I kept insisting that we should include him, but everyone else disagreed.
 
 I would have liked Park for much the same reason.
 

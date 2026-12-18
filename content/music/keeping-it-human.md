@@ -68,7 +68,7 @@ Bandcamp's commitment to a human community goes further than that, and I underst
 
 I do not know what makes music human. I am not sure anyone does. More importantly, I am no longer sure it is the right question.
 
-A song does not owe us a biography. It does not become better because someone suffered over it, spent years learning how to make it, or depended on it for a living. Nor does it become worse because some part of its existence was delegated to something non-human. Those things may matter when we talk about labour, consent, authorship or compensation. They do not tell us what the song is worth once it reaches our ears.
+A song does not owe us a biography. It does not become better because someone suffered over it, spent years learning how to make it, or depended on it for a living. Nor does it become worse because some part of its existence was delegated to something non-human. Those things may matter when we talk about labour, consent, authorship or compensation. They do not tell us what the song is worth [[What Reaches My Ears|once it reaches our ears]].
 
 Perhaps music only needs to be worth listening to.
 
