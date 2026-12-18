@@ -1,4 +1,5 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
+import { registerCondition } from "./quartz/plugins/loader/conditions"
 import { componentRegistry } from "./quartz/components/registry"
 import type { QuartzComponentConstructor } from "./quartz/components/types"
 import EssayBacklinks from "./quartz/components/EssayBacklinks"
@@ -6,6 +7,8 @@ import SiteFooter from "./quartz/components/SiteFooter"
 import SeriesNavigation from "./quartz/components/SeriesNavigation"
 import { EssayRSS } from "./quartz/plugins/emitters/essayRss"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
+
+registerCondition("index-only", (props) => props.fileData.slug === "index")
 
 const config = await loadQuartzConfig()
 export default config

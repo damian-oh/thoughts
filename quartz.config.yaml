@@ -225,7 +225,18 @@ plugins:
   - source: github:quartz-community/footer
     enabled: false
   - source: github:quartz-community/recent-notes
-    enabled: false
+    enabled: true
+    options:
+      title: Recent Notes
+      limit: 5
+      linkToMore: false
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      priority: 20
+      condition: index-only
   - source: github:quartz-community/spacer
     enabled: true
     options: {}
