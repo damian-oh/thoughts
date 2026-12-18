@@ -4,3 +4,11 @@
 article p[id] {
   scroll-margin-top: 5rem;
 }
+
+html[saved-theme="light"] {
+  --lightgray: #c4c4c4;
+}
+
+html[saved-theme="dark"] {
+  --lightgray: #525252;
+}
