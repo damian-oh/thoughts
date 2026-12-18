@@ -14,4 +14,5 @@ Programming gives me ways to observe how deterministic systems work and what can
 - [[I Like Building Things]]: On enjoying building software more than writing code itself.
 - [[No Space Left to Delete]]: An unexpected difficulty in freeing up disk space on a Raspberry Pi.
 - [[A Typo in the Endpoint]]: A small reminder of why I do not miss writing code by hand.
+- [[Two Days]]: Connecting eight sensors in Seoul to a new backend from my home in Canada.
 - [[Conditions and Boundaries]]: Moving from music to programming, and wondering what drew me to both.
