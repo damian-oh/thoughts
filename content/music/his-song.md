@@ -41,12 +41,8 @@ Whatever the reason, I remember thinking, *Let's just go for it. If he doesn't l
 
 I played the solo. He kept it.
 
-The song is out now.
-
 Listening to the finished track, I think he was right about the top note.
 
-I like the solo. I think it suits the song well.
-
-Had *Siren* been my song, however, I am not sure I would have kept it.
+I also like the solo. I think it suits the song well. Had *Siren* been my song, however, I am not sure I would have kept it.
 
 I am glad he did.
