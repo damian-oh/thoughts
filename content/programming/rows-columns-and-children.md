@@ -114,9 +114,9 @@ Row(
 )
 ```
 
-It turns out that I want to keep the word `children`. This made me think about how I write Python.
+It turns out that I want to keep the word `children`.
 
-Consider the following two ways of creating a rectangle.
+This makes me think about how I write Python. Consider the following two ways of creating a rectangle.
 
 ```python
 rectangle = Rectangle(
