@@ -13,6 +13,7 @@ I studied music, wanted to leave it, and eventually started playing again. These
 - [[Wrong Notes and Backspace]]: A preference for revision and the unexpected enjoyment of improvisation.
 - [[The Sound I Had in Mind]]: Finding and recording a guitar solo without being able to hear it in my mind beforehand.
 - [[A Shorter Solo]]: On shortening guitar solos to better serve the song.
+- [[His Song]]: I played what the songwriter asked for. I also played something he had not asked for.
 - [[Played with the Feet]]: On my preferences in guitar gear and what I consider part of the instrument.
 - [[What Came Naturally]]: Reconsidering my own judgment about musical talent.
 - [[You Took Me Home]]: Two conversations after a performance I was unhappy with, and a night I enjoyed.

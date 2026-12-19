@@ -16,4 +16,4 @@ I have often found that shortening a solo allows me to play something that bette
 
 Separately, if there is a wind instrument in the band, such as a saxophone, I usually leave the solo to that player. [[What I Mean by Belief|I believe]] that instruments that rely on breath often carry emotion and intention more directly than stringed ones.
 
-For me, a guitar solo is something to shorten or avoid whenever possible. When I do have to play one, the goal is to make those few bars count.
+For me, a guitar solo is something to [[His Song|shorten or avoid whenever possible]]. When I do have to play one, the goal is to make those few bars count.
