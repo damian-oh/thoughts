@@ -17,6 +17,7 @@ I studied music, wanted to leave it, and eventually started playing again. These
 - [[Played with the Feet]]: On my preferences in guitar gear and what I consider part of the instrument.
 - [[What Came Naturally]]: Reconsidering my own judgment about musical talent.
 - [[You Took Me Home]]: Two conversations after a performance I was unhappy with, and a night I enjoyed.
+- [[I Did Not Grow Up Here]]: The guitarist who replaced me, a conversation on the drive home, and a songwriting camp I never attended.
 
 ## Making and Method
 
