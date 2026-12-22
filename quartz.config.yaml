@@ -154,6 +154,29 @@ plugins:
     enabled: true
   - source: github:quartz-community/explorer
     enabled: true
+    options:
+      # Keep top-level folders in the Collections order from content/index.md.
+      sortFn: |-
+        (a, b) => {
+          if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+
+          const order = {
+            "music/index": 1,
+            "programming/index": 2,
+            "sports/index": 3,
+            "experience-and-understanding/index": 4,
+            "uncertainty-and-participation/index": 5,
+            "second-thoughts/index": 6,
+            "harmony-and-explanation/index": 7,
+            "executable-thoughts/index": 8,
+          }
+
+          return (order[a.slug] ?? Infinity) - (order[b.slug] ?? Infinity)
+            || a.displayName.localeCompare(b.displayName, undefined, {
+              numeric: true,
+              sensitivity: "base",
+            })
+        }
     layout:
       position: left
       priority: 50
