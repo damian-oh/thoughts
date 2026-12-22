@@ -33,7 +33,7 @@ He has yet to ask me to join.
 
 I suspect he remembers why I left my previous band. In my experience, however, it is common to play a few shows with a band and gradually become a member without anyone ever asking the question.
 
-The other evening, I went to see one of my friend's former teachers perform. He had taught my friend at a songwriting camp. I particularly liked what he did with an E-Bow. More importantly, I liked his songs.
+The other evening, I went to see one of my friend's former teachers perform. He had taught my friend at a songwriting camp. I particularly liked what he did with an [E-Bow](https://youtube.com/shorts/KI0NBkEDBNc?si=bBVwOUuUlPM7MpFd). More importantly, I liked his songs.
 
 He was happy to see my friend. He gave me a very warm welcome, too.
 
