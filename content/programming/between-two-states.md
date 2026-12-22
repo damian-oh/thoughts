@@ -77,6 +77,6 @@ But I no longer draw the line between those two states in the same place.
 
 ---
 
-Below is a short demonstration of the program.
+You can [[Consciousness Oscillation|run the program in your browser]] or watch a short demonstration below.
 
 [Consciousness Oscillation - Watch on YouTube](https://youtube.com/shorts/yu-G5OhdW2I?si=1NpIh9l5N_KoH7YL)

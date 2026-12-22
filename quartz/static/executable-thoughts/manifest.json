@@ -1,0 +1,32 @@
+{
+  "consciousness-oscillation": {
+    "source": "scripts/consciousness-oscillation/consciousness_oscillation.py",
+    "repository": "https://github.com/damian-oh/consciousness-oscillation",
+    "commit": "148f3edb7a52b3049e3775ebfa3e44af19f01182"
+  },
+  "existential-paralysis": {
+    "source": "scripts/existential-paralysis/existential_paralysis.py",
+    "repository": "https://github.com/damian-oh/existential-paralysis",
+    "commit": "97b218b1a2ac9bf3632d10797e83e8ea24cf268c"
+  },
+  "final-recursion": {
+    "source": "scripts/final-recursion/final_recursion.py",
+    "repository": "https://github.com/damian-oh/final-recursion",
+    "commit": "09f9f2702bbc23748fab9814de5010a7a49c6cd2"
+  },
+  "null-subject": {
+    "source": "scripts/null-subject/null_subject.py",
+    "repository": "https://github.com/damian-oh/null-subject",
+    "commit": "91998447cc97b7a42d4594e39326e79565357d03"
+  },
+  "transparent-observer": {
+    "source": "scripts/transparent-observer/transparent_observer.py",
+    "repository": "https://github.com/damian-oh/transparent-observer",
+    "commit": "70a3a18bf43079d449862ae36db719c6d00c57c7"
+  },
+  "ugly-clearness": {
+    "source": "scripts/ugly-clearness/ugly_clearness.py",
+    "repository": "https://github.com/damian-oh/ugly-clearness",
+    "commit": "e9292c9babd7addd718c64b52379191c2cd03573"
+  }
+}

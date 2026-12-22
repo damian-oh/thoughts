@@ -258,6 +258,24 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
     `)
   }
 
+  componentResources.afterDOMLoaded.push(`
+    document.addEventListener("nav", () => {
+      const panel = document.querySelector("article .python-runner[data-script]")
+      if (!panel) return
+      let disposed = false
+      let cleanup
+      window.addCleanup(() => {
+        disposed = true
+        cleanup?.()
+      })
+      import("/static/executable-thoughts/runner.js").then(({ mount }) => {
+        if (!disposed) cleanup = mount(panel)
+      }).catch(() => {
+        if (!disposed) panel.textContent = "Could not load the runner. Please reload the page."
+      })
+    })
+  `)
+
   if (cfg.enableSPA) {
     componentResources.afterDOMLoaded.push(spaRouterScript)
   } else {

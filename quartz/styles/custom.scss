@@ -12,3 +12,72 @@ html[saved-theme="light"] {
 html[saved-theme="dark"] {
   --lightgray: #525252;
 }
+
+.python-runner {
+  margin: 1.5rem 0 1rem;
+  min-width: 0;
+  container-type: inline-size;
+
+  .runner-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  button {
+    font: inherit;
+    font-weight: 600;
+    background: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--lightgray);
+    border-radius: 5px;
+    padding: 0.4rem 0.85rem;
+    min-height: 2.5rem;
+    cursor: pointer;
+
+    &:first-child:enabled {
+      background: var(--secondary);
+      color: var(--light);
+    }
+
+    &:enabled:hover {
+      border-color: var(--secondary);
+      text-decoration: underline;
+    }
+
+    &:disabled {
+      color: var(--gray);
+      cursor: default;
+    }
+  }
+
+  [role="status"] {
+    margin-left: auto;
+    color: var(--darkgray);
+    font-size: 0.95rem;
+  }
+
+  pre {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1rem;
+    min-height: 9rem;
+    max-height: min(55vh, 30rem);
+    overflow: auto;
+    white-space: pre;
+    font: 0.875rem/1.45 var(--codeFont);
+    font-variant-ligatures: none;
+    color: var(--darkgray);
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: 5px;
+
+    &:empty::before {
+      content: "Program output will appear here.";
+      white-space: normal;
+      color: var(--darkgray);
+    }
+  }
+}
