@@ -43,7 +43,7 @@ I had always considered Guardiola an extraordinary manager. Even before City won
 
 Two years later, City reached the Champions League final again.
 
-On the night of the match in South Korea, I went to Pet Sounds, a bar in Itaewon, with one of my closest friends. He is a saxophonist, and we have known each other since we were seven.
+On the night of the match in South Korea, I went to [Pet Sounds](https://www.instagram.com/petsoundsmusicpub/), a bar in Itaewon, with one of my closest friends. He is a saxophonist, and we have known each other since we were seven.
 
 City were playing Inter Milan.
 
@@ -81,7 +81,7 @@ The club has faced serious proceedings over breaches of the Premier League's fin
 
 But as the case developed, I began taking it more seriously.
 
-In September 2026, an independent commission found that City had committed serious breaches of the league's financial rules over several seasons. The club appealed the decision, and the process remains ongoing.
+In September 2026, an independent commission found that City had committed [serious breaches of the league's financial rules](https://en.wikipedia.org/wiki/Manchester_City_F.C._financial_breaches_scandal) over several seasons. The club appealed the decision, and the process remains ongoing.
 
 I do not want to dismiss the findings simply because I support the club.
 

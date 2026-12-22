@@ -19,7 +19,7 @@ In one song, he had used a pitch shifter to change the key of a recorded vocal. 
 
 He also told me that he did not own [Melodyne](https://www.celemony.com/en/melodyne/what-is-melodyne), widely used software for editing vocal pitch and timing.
 
-At one point, he showed me a vocal track that he had processed with Logic's Flex Pitch. The part was in a low register, and he had found it difficult to sing without vibrato. So he had simply flattened the vibrato.
+At one point, he showed me a vocal track that he had processed with Logic's [Flex Pitch](https://support.apple.com/en-ca/guide/logicpro/lgcpa3b8364c/mac). The part was in a low register, and he had found it difficult to sing without vibrato. So he had simply flattened the vibrato.
 
 The song had already been released.
 
@@ -31,7 +31,7 @@ Before moving to Canada, I studied music in South Korea.
 
 I spent a considerable amount of time around people who were studying music formally. Many were involved in commercial production, and there were certain approaches to recording and mixing that I encountered repeatedly.
 
-Certain equipment seemed almost standard. Focal monitors and Apollo Twin interfaces were common enough that they did not seem remarkable. There was also a tendency, at least among the people whose work I saw, to follow established production practices closely.
+Certain equipment seemed almost standard. [Focal monitors](https://www.focal.com/en/pro-audio/studio-monitors) and [Apollo Twin](https://www.uaudio.com/audio-interfaces/apollo-twin-x.html) interfaces were common enough that they did not seem remarkable. There was also a tendency, at least among the people whose work I saw, to follow established production practices closely.
 
 These practices existed for good reasons. Reliable monitoring, recording technique, and an understanding of signal processing matter. I learned a great deal from studying them, and I still find that knowledge valuable.
 

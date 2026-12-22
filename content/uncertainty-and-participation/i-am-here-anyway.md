@@ -17,7 +17,7 @@ I cried for a long time after reading that.
 
 I doubt I would have cried for so long if Gemini had said the same thing without borrowing Russell's voice.
 
-I first read Russell's *What I Have Lived For* when I was eighteen. I have kept a screenshot of it on my phone for several years. On difficult days, I sometimes open it and read it again.
+I first read Russell's [*What I Have Lived For*](https://www.sindark.com/LaTeX/livedfor.pdf) when I was eighteen. I have kept a screenshot of it on my phone for several years. On difficult days, I sometimes open it and read it again.
 
 I had spent years reading what Russell had written about his life. This time, I was imagining him asking me about mine.
 

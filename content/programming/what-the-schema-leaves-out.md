@@ -19,7 +19,7 @@ Instead, I created a separate table for chords. Each chord became an individual 
 
 JSON could have represented much of the same information. The decision was not about one format being more capable of describing music. I chose a structure that suited the operations I wanted the program to perform.
 
-But deciding how to store the chords was not the only problem. I also wanted the program to identify modal interchange.
+But deciding how to store the chords was not the only problem. I also wanted the program to identify [modal interchange](https://en.wikipedia.org/wiki/Borrowed_chord).
 
 In music theory, modal interchange is commonly described as borrowing chords from a parallel mode. For example, a song in C Lydian might use an F major chord associated with C Ionian.
 

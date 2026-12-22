@@ -9,7 +9,7 @@ aliases:
   - /what-i-do-not-need-to-know
 ---
 
-I have written backend applications in both C# with .NET and Python with FastAPI, and of the two, I prefer Python.
+I have written backend applications in both C# with .NET and Python with [FastAPI](https://fastapi.tiangolo.com/), and of the two, I prefer Python.
 
 This is not because I believe Python is inherently superior. Both languages and their ecosystems offer powerful tools, and there are problems for which I might prefer one over the other. But I have always appreciated how Python allows me to concentrate on the problem I am trying to solve.
 

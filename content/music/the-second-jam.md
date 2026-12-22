@@ -9,7 +9,7 @@ aliases:
   - /the-second-jam
 ---
 
-In May 2026, I visited South Korea after completing my studies at Niagara College. I went to Strange Fruit, a small underground live music venue and bar in Hongdae, with two friends from Howon University.
+In May 2026, I visited South Korea after completing my studies at Niagara College. I went to [Strange Fruit](https://www.instagram.com/strangefruit.seoul/), a small underground live music venue and bar in Hongdae, with two friends from Howon University.
 
 After a band's performance, an open jam began. It would continue until four or five in the morning. I was the first guitarist to play. Some of the musicians working at the venue were seniors from Howon University. I joined them, picked up the guitar, and tried to play.
 
@@ -25,7 +25,7 @@ What I could not explain was how he made those choices in the moment.
 
 The lines were beautiful, and they seemed to come naturally to him. I remember thinking that he possessed something I could never acquire, however much I practised.
 
-During the first few days, we held a lot of informal jam sessions. I joined them, but hearing the other guitarists had already unsettled me. At one point, we played B-flat rhythm changes at around 160 BPM. It was a progression I knew how to play. Yet I found myself unable to think of anything beyond a few pentatonic phrases.
+During the first few days, we held a lot of informal jam sessions. I joined them, but hearing the other guitarists had already unsettled me. At one point, we played B-flat [rhythm changes](https://en.wikipedia.org/wiki/Rhythm_changes) at around 160 BPM. It was a progression I knew how to play. Yet I found myself unable to think of anything beyond a few pentatonic phrases.
 
 I had entered university by playing jazz. Yet I was struggling to play something I already knew. Experiences like that kept happening. Gradually, I began avoiding opportunities to play. Eventually, [[I Thought I Was Done With Music|I stopped wanting to listen to music as well]]. For several years, I rarely even carried earbuds when I went out.
 

@@ -8,7 +8,7 @@ aliases:
   - /not-yet
 ---
 
-If I had to name my two favourite bands, I would almost always choose Oasis and NELL.
+If I had to name my two favourite bands, I would almost always choose Oasis and [NELL](https://en.wikipedia.org/wiki/Nell_(band)).
 
 I have already written about [[What Noel Gallagher Knew|Noel Gallagher]], and how studying music made me increasingly uncertain about what it meant to know how to write a good song.
 
@@ -26,7 +26,7 @@ NELL seemed unusually good at both.
 
 The melodies were beautiful. The arrangements could be sophisticated without losing their direction. The sounds themselves seemed to carry something that the lyrics did not need to explain.
 
-Years later, NELL released *C*.
+Years later, NELL released [*C*](https://open.spotify.com/album/2CioOOn0B4nc75BNnVLEXy?si=lwEXUtP-QU6S4P4_enBBfA).
 
 I thought it was their most accomplished album, and perhaps the one that sounded most clearly like NELL to me.
 
@@ -52,7 +52,7 @@ I could identify what I disliked about certain arrangements or lyrics. I could d
 
 I still cannot offer a satisfactory definition of what makes NELL sound like NELL.
 
-Then, this year, they released *X*.
+Then, this year, they released [*X*](https://open.spotify.com/album/1loLqI6ATADVt3CdUl1J1X?si=TmBDjcJJQZG9lEYtUg-6ew).
 
 I approached the album with anticipation and some nervousness. I had been listening to NELL for long enough to know that a new release would matter to me, but the previous two albums had made me uncertain about what to expect.
 

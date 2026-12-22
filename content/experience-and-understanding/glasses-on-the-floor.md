@@ -8,11 +8,11 @@ aliases:
   - /glasses-on-the-floor
 ---
 
-Recently, I read a short note I had written in Korean in 2019, during my first year at Howon University. It was a response to Romain Gary's *The Birds Come to Die in Peru*.
+Recently, I read a short note I had written in Korean in 2019, during my first year at Howon University. It was a response to Romain Gary's [*The Birds Come to Die in Peru*](https://en.wikipedia.org/wiki/Birds_in_Peru).
 
 In the note, I had written down a conversation from a Tuesday evening on the bus back to Seoul. I was sitting next to a classmate who played drums, and we were talking about what makes something art.
 
-He brought up a story, perhaps the well-known prank from a few years earlier, about someone leaving a pair of glasses on the floor of an art gallery. Within minutes, visitors had gathered around the glasses, as though they were part of the exhibition.
+He brought up a story, perhaps the well-known prank from a few years earlier, about someone [leaving a pair of glasses on the floor of an art gallery](https://www.theguardian.com/us-news/2016/may/27/pair-of-glasses-left-on-us-gallery-floor-mistaken-for-art). Within minutes, visitors had gathered around the glasses, as though they were part of the exhibition.
 
 My classmate's point, as far as I remember, was about the limits of subjective interpretation. If the glasses had been dropped by accident, could the audience's attention turn them into art?
 

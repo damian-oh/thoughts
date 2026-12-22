@@ -21,7 +21,7 @@ I started by going through the source code and database of the existing system t
 
 The plan was to have a Python program read the sensors over [Modbus](https://en.wikipedia.org/wiki/Modbus) and publish the readings to the new server via MQTT.
 
-I gave Codex the relevant information. Codex wrote almost all of the code. I read through it, made a few changes where necessary, and ran it on the Raspberry Pi. We also discussed what to try when something went wrong.
+I gave [Codex](https://chatgpt.com/codex) the relevant information. Codex wrote almost all of the code. I read through it, made a few changes where necessary, and ran it on the Raspberry Pi. We also discussed what to try when something went wrong.
 
 I wanted to start with simulated data, connect one or two actual sensors, and then move on to all eight.
 
@@ -31,7 +31,7 @@ The server had a web interface. I wanted to open it on my computer, but the Rasp
 
 I asked Codex how I could access it.
 
-An SSH tunnel.
+An [SSH tunnel](https://en.wikipedia.org/wiki/Tunneling_protocol#Secure_Shell_tunneling).
 
 I forwarded two ports, one for the web interface and the other for real-time updates over MQTT. I registered a simulated device, approved it, and connected its temperature and humidity readings to the corresponding fields in the web interface.
 

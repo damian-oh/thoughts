@@ -13,11 +13,11 @@ One of the reasons I like [[What I Do Not Need to Know|Python]] is that it allow
 
 Sometimes, however, I would rather write a little more code.
 
-One of my favourite things about Flutter is the way it allows me to describe a user interface.
+One of my favourite things about [Flutter](https://flutter.dev/) is the way it allows me to describe a user interface.
 
 Suppose I wanted to build a simple music player. I would like to have the album cover on the left, with the title of the song and the name of the artist on the right, one above the other. Below them, I would like to have three buttons to go to the previous song, play the current song, and go to the next song.
 
-In SwiftUI, I could describe the layout as follows.
+In [SwiftUI](https://developer.apple.com/documentation/swiftui/), I could describe the layout as follows.
 
 ```swift
 VStack {

@@ -9,9 +9,9 @@ aliases:
   - /the-last-game-at-home
 ---
 
-I began supporting the Doosan Bears, a Korean baseball team based in Seoul, when I was eight or nine.
+I began supporting the [Doosan Bears](https://en.wikipedia.org/wiki/Doosan_Bears), a Korean baseball team based in Seoul, when I was eight or nine.
 
-It started because of my [[What I Hope to Be Able to Say#^father|father]]. He had supported the Bears since he was a child, when the KBO was first established.
+It started because of my [[What I Hope to Be Able to Say#^father|father]]. He had supported the Bears since he was a child, when the [KBO](https://en.wikipedia.org/wiki/KBO_League) was first established.
 
 I remember sitting with him in front of the television in 2015, watching the Bears win their first championship in fourteen years.
 
@@ -37,7 +37,7 @@ After 2019, I stopped watching baseball.
 
 I do not quite know why. My life moved on, I eventually left Korea, and the Bears went through more difficult seasons in the 2020s. For several years, I rarely thought about them.
 
-On October 12, 2026, the Bears played their final regular-season game at Jamsil Baseball Stadium. The stadium is scheduled to be demolished and replaced by a new ballpark planned to open in 2032.
+On October 12, 2026, the Bears played their final regular-season game at [Jamsil Baseball Stadium](https://en.wikipedia.org/wiki/Jamsil_Baseball_Stadium). The stadium is scheduled to be demolished and replaced by a new ballpark planned to open in 2032.
 
 Kim In-sik, a legendary former manager who led the last championship win before 2015, threw the ceremonial first pitch. Yang Eui-ji, the catcher who had led the team's success in the 2010s and had since returned to Doosan, received it behind the plate.
 

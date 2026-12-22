@@ -8,7 +8,7 @@ aliases:
   - /a-different-kind-of-attention
 ---
 
-I remember an exam from a C# .NET MAUI course at Niagara College.
+I remember an exam from a C# [.NET MAUI](https://learn.microsoft.com/en-us/dotnet/maui/) course at Niagara College.
 
 At the time, I was also working remotely for a company in South Korea. Another developer had left unexpectedly, leaving me with a considerable amount of work. I had slept for only about an hour the night before the exam.
 

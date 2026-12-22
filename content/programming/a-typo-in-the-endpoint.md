@@ -9,7 +9,7 @@ aliases:
   - /a-typo-in-the-endpoint
 ---
 
-Not long ago, I decided to write a FastAPI project by hand for the first time in a while.
+Not long ago, I decided to write a [FastAPI](https://fastapi.tiangolo.com/) project by hand for the first time in a while.
 
 It was a simple setup. I put together a basic structure like this:
 

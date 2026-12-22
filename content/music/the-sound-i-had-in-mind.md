@@ -11,7 +11,7 @@ aliases:
 
 A songwriter friend of mine in South Korea asked me to record guitar for [a song](https://youtu.be/Y4G6bDkNt08) he was working on.
 
-He told me that it was a song that needed a Gibson ES-335. I had been playing an ES-335 for ten years. I thought I had a fairly good idea of what he meant.
+He told me that it was a song that needed a [Gibson ES-335](https://en.wikipedia.org/wiki/Gibson_ES-335). I had been playing an ES-335 for ten years. I thought I had a fairly good idea of what he meant.
 
 For the intro, I followed the piano melody using octaves, played with the thumb of my right hand. There was also a four-bar guitar solo in the middle of the song. I played along with the track a few times, trying different things.
 

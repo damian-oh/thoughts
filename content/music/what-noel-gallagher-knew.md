@@ -20,7 +20,7 @@ What did Noel Gallagher know?
 
 There is a story he has told about [*Live Forever*](https://youtu.be/485CSGur7YE?si=tWs4nNdj5kJLe2ZD).
 
-Years after writing it, he contrasted the song with Nirvana's *I Hate Myself and Want to Die*. He remembered hearing the title and rejecting the attitude behind it. Whatever else might be said about Kurt Cobain or the song, Gallagher did not want to occupy that position. He saw *Live Forever* as moving in the opposite direction. Cobain himself later described the title as a joke. That makes Gallagher's reaction interesting in a different way: perhaps it tells me less about Cobain than about what Gallagher refused to make of music.
+Years after writing it, he contrasted the song with Nirvana's [*I Hate Myself and Want to Die*](https://youtu.be/Lf986x4Rlxg?si=1AQTMJV1titP0rf1). He remembered hearing the title and rejecting the attitude behind it. Whatever else might be said about Kurt Cobain or the song, Gallagher did not want to occupy that position. He saw *Live Forever* as moving in the opposite direction. Cobain himself later described the title as a joke. That makes Gallagher's reaction interesting in a different way: perhaps it tells me less about Cobain than about what Gallagher refused to make of music.
 
 The contrast becomes more interesting when placed beside Gallagher's own childhood. He has described his father as violent and has spoken openly about being beaten by him. He has also described withdrawing into his own world, with the guitar becoming that world. Yet he has also pointed out that he never really wrote songs about the abuse.
 

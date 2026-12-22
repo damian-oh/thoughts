@@ -48,7 +48,7 @@ Several years ago, I watched a major television drama. I enjoyed the show itself
 
 At the time, my reaction was simple. I thought the music was poor, wished someone had done a better job, and moved on.
 
-Years later, systems such as Suno have made that memory harder for me to dismiss.
+Years later, systems such as [Suno](https://suno.com/discover) have made that memory harder for me to dismiss.
 
 They can now produce, in minutes and at negligible cost, music polished enough to compete with much of the functional music already being made for television, advertising, games and online media. I do not mean that they can reliably make great music. I mean something more uncomfortable: the economic justification for paying a human being to produce mediocre music is becoming difficult to defend.
 

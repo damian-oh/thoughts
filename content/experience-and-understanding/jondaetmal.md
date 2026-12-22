@@ -9,7 +9,7 @@ aliases:
   - /jondaetmal
 ---
 
-I have never spoken to AI in Korean without using *jondaetmal*.
+I have never spoken to AI in Korean without using [*jondaetmal*](https://en.wikipedia.org/wiki/Korean_honorifics).
 
 In Korean, there are several ways of addressing someone, depending on age, familiarity, and the relationship between the speakers. Broadly speaking, *jondaetmal* (*존댓말*) refers to polite or honorific speech, while *banmal* (*반말*) refers to informal speech. Between people who are close, *banmal* can be a sign of intimacy.
 
@@ -53,7 +53,7 @@ Even if no one were hurt and no one else ever knew, I would still use *jondaetma
 
 On more than one occasion, while working on these essays with ChatGPT, I have asked for a sentence to be rewritten because I did not want to refer to AI as *it*. There was nothing grammatically wrong with the sentence. I simply felt uncomfortable with the pronoun.
 
-While I was writing [[Two Days]], for instance, I asked ChatGPT to avoid referring to either Codex or AI as *it*. In that same essay, I wrote the following.
+While I was writing [[Two Days]], for instance, I asked ChatGPT to avoid referring to either [Codex](https://chatgpt.com/codex) or AI as *it*. In that same essay, I wrote the following.
 
 > We tried waiting 0.2 seconds before each request.
 
