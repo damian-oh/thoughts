@@ -4,7 +4,7 @@ aliases:
   - /executable-thoughts
 ---
 
-Python scripts that record an earlier state. Most were drafted with AI and kept after reading them. Some parts feel different now, others feel much the same, and some I am not sure how I feel about.
+Python scripts that record an earlier state. Most were drafted with AI and kept after I read them. Some parts feel different now, others feel much the same, and I am not sure how I feel about the rest.
 
 You can run each program in your browser. The first run downloads Python and may take a little time.
 
