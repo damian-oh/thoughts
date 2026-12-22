@@ -35,4 +35,4 @@ I studied music, wanted to leave it, and eventually started playing again. These
 - [[What They Hear Now]]: What I learned from Miles Davis about music and paying attention to what matters.
 - [[music-not-just-atmosphere|Music, Not Just Atmosphere]]: On the difference between creating an atmosphere and writing music, and the kind of musician I respect.
 - [[I Do Not Like the Beatles]]: On musical taste and what it means to like or dislike a musician.
-- [[My Father's Phone]]: A song my father played for us a few days before I left for Canada.
+- [[my-fathers-phone|My Father's Phone]]: A song my father played for us a few days before I left for Canada.
