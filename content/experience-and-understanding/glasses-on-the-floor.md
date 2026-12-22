@@ -8,7 +8,7 @@ aliases:
   - /glasses-on-the-floor
 ---
 
-Recently, I read a short note I had written in Korean in 2019, during my first year at Howon University. It was a response to Romain Gary's [*The Birds Come to Die in Peru*](https://en.wikipedia.org/wiki/Birds_in_Peru).
+Recently, I read a short note I had written in Korean in 2019, during my first year at Howon University. It was a response to Romain Gary's *The Birds Come to Die in Peru*.
 
 In the note, I had written down a conversation from a Tuesday evening on the bus back to Seoul. I was sitting next to a classmate who played drums, and we were talking about what makes something art.
 

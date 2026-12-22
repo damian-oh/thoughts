@@ -22,3 +22,4 @@ I am trying to log what happens: playing music, building software, people I reme
 - [[second-thoughts/index|Second Thoughts]]: Returning to my own essays to examine tensions, errors, and what I actually meant.
 - [[sports/index|Sports]]: Playing sports, supporting teams, and remembering the people I shared those games with.
 - [[uncertainty-and-participation/index|Uncertainty and Participation]]: How much do I need to understand before I can take part in my own life?
+- [[executable-thoughts/index|Executable Thoughts]]: Some of my earlier thoughts, expressed in Python. You can run them.
