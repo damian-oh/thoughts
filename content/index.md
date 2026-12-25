@@ -2,7 +2,7 @@
 title: Home
 ---
 
-I studied music in South Korea and programming in Canada.
+I studied music in South Korea and programming in Canada. I like finding out why things are the way they are, even when I already know how to work with them.
 
 I am trying to log what happens: playing music, building software, people I remember, and things I find difficult to understand. Many of these notes concern what happens when that understanding is incomplete and I have to decide what to do anyway.
 
