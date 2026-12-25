@@ -10,6 +10,7 @@ These notes concern experiences I have had trouble describing or understanding.
 
 - [[What Is Not Made Explicit]]: A personal account of remembering and understanding through explicit information.
 - [[The Possibility That I Am Wrong]]: A reflection on belief, uncertainty, and revising one's position.
+- [[Highly Unlikely]]: An attempt to determine whether one of my favourite T-shirts accurately describes me.
 - [[Glasses on the Floor]]: A habit of testing boundaries, revisited through a memory of a bus ride.
 - [[A Different Kind of Attention]]: Comparing how I experienced concentration while programming, squatting, and playing guitar.
 - [[If I Cannot Tell]]: Questioning the importance of differences that do not survive a blind test.
