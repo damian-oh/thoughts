@@ -4,7 +4,7 @@ aliases:
   - /experience-and-understanding
 ---
 
-These notes concern experiences I have had trouble describing or understanding.
+I sometimes find that I understand an experience less well than I thought I did. Trying to describe it is often how I find out.
 
 ## Cognition, Belief, and Boundaries
 

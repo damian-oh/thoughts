@@ -4,7 +4,7 @@ aliases:
   - /music
 ---
 
-I studied music, wanted to leave it, and eventually started playing again. These notes concern listening, making music, and the distance between understanding how something works and knowing what to do.
+I once thought I was done with music. I have since written quite a lot about it.
 
 ## Playing and Returning
 
