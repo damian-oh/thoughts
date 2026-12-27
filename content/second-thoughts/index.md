@@ -4,7 +4,7 @@ aliases:
   - /second-thoughts
 ---
 
-As the notes on this site accumulate, I find tensions between things I have written so far. Some reveal errors in my reasoning or expression. Others make me reconsider what I meant in the first place.
+As the notes on this site accumulate, I find tensions between things I have written. Some reveal errors in my reasoning or expression. Others make me reconsider what I meant in the first place.
 
 These notes concern what I discover when I return to my own writing.
 
