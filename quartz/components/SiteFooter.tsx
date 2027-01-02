@@ -5,7 +5,9 @@ export default (() => {
   const SiteFooter: QuartzComponent = ({ displayClass }) => (
     <footer class={`site-footer ${displayClass ?? ""}`}>
       <p class="site-footer-main">
-        <span>© {new Date().getFullYear()} Damian Oh</span>
+        <span>
+          © <span class="site-footer-year">{new Date().getFullYear()}</span> Damian Oh
+        </span>
         <span>
           <span aria-hidden="true">· </span>
           <a href="https://damianoh.com">Portfolio</a>
@@ -32,5 +34,11 @@ export default (() => {
   )
 
   SiteFooter.css = style
+  SiteFooter.afterDOMLoaded = `
+    document.addEventListener("nav", () => {
+      const year = document.querySelector(".site-footer-year")
+      if (year) year.textContent = String(new Date().getFullYear())
+    })
+  `
   return SiteFooter
 }) satisfies QuartzComponentConstructor
